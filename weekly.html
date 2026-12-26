@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آرتابین تاک | از حجره و نسیه تا تجارت قابل اعتماد</title>
+  <meta name="description" content="سلسله محتوای ۱۲ قسمتی آرتابین تاک در ۳ فصل: کالبدشکافی معامله واقعی، تله‌های درون شرکت و سپر دفاعی دیجیتال در بازار فلزات ایران." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent is-active">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>آرتابین تاک</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html" class="is-active">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero subpage-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container subpage-hero__grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>پادکست و سلسله محتوای تخصصی بازار فلزات</span>
+          </div>
+          <h1 class="hero-title">از «حجره و نسیه» تا <span class="text-copper-gradient">تجارت قابل اعتماد</span></h1>
+          <p class="hero-lead">
+            در <strong>آرتابین تاک</strong> حرف از شعار و نسخه‌پیچی فناوری نیست. نقطه شروع ما <strong>کالبدشکافی یک معامله واقعی خرید و فروش</strong> است؛ جایی که پول، زمان و اعتماد پشت تلفن، واتس‌اپ و چک سه‌ماهه درگیر ریسک می‌شود.
+          </p>
+          <form class="newsletter-form" id="weeklyPageForm">
+            <input type="email" id="weeklyPageEmail" placeholder="ایمیل سازمانی یا شخصی خود را وارد کنید" required aria-label="نشانی ایمیل" />
+            <button type="submit" class="btn btn-copper">عضویت رایگان در ویکلی</button>
+          </form>
+          <p class="form-feedback" id="weeklyPageFeedback" role="status"></p>
+        </div>
+
+        <div class="weekly-kpi-panel">
+          <div class="kpi-tile">
+            <small>ساختار سلسله محتوا</small>
+            <strong>۳ فصل</strong>
+            <span class="ticker-up">مسیر تدریجی</span>
+          </div>
+          <div class="kpi-tile">
+            <small>تعداد قسمت‌های طراحی‌شده</small>
+            <strong>۱۲ قسمت</strong>
+            <span style="color:var(--copper-300); font-weight:600;">پادکست و ویدیوکست</span>
+          </div>
+          <div class="kpi-tile">
+            <small>نقطه شروع گفتگو</small>
+            <strong>معامله واقعی</strong>
+            <span style="color:var(--text-on-dark-muted);">بدون واژه فناورانه</span>
+          </div>
+          <div class="kpi-tile">
+            <small>خروجی هر قسمت</small>
+            <strong>معیار عملی</strong>
+            <span style="color:var(--text-on-dark-muted);">برای مدیر خرید و فروش</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Foundational Stances -->
+    <section class="section services-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark"><span class="eyebrow-line"></span><span>مواضع ثابت آرتابین تاک</span></div>
+            <h2 class="section-title">چهار اصل پیش از شروع هر گفتگو</h2>
+          </div>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline-step"><span>گام ۰۱ · تاریخ</span><h4>پیش‌زمینه تاریخی</h4><p>هر موضوع از ریشه تاریخی‌اش باز می‌شود: کاروانسرا، حجره، برات و مقیاس‌های کهن تجارت فلز.</p></div>
+          <div class="timeline-step"><span>گام ۰۲ · تطور</span><h4>سیر تحول در زمان</h4><p>مرور مسیر تغییر از دفترچه و تلفن و فکس تا اکسل، واتس‌اپ و بازارگاه‌های مدیریت‌شده.</p></div>
+          <div class="timeline-step"><span>گام ۰۳ · تخصص</span><h4>کالبدشکافی امروز</h4><p>ورود به جزئیات فنی، مالی، اعتباری، کدینگ، بازرسی و مقررات واقعی امروز بازار ایران.</p></div>
+          <div class="timeline-step"><span>گام ۰۴ · عمل</span><h4>معیار و تصمیم عملی</h4><p>جمع‌بندی بدون شعار با یک اقدام مشخص برای مدیر خرید، فروش یا مالی جهت کاهش ریسک.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Historical Evolution Track (Barter -> AI -> Blockchain -> Secure Platform) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark"><span class="eyebrow-line"></span><span>خط زمانی محوری محتوای آرتابین</span></div>
+            <h2 class="section-title">سیر تطور «معامله» از گذشته تا بستر امن آینده</h2>
+          </div>
+          <p class="section-desc">
+            هسته اصلی تمام بحث‌های ما یک چیز است: <strong>معامله میان خریدار و فروشنده</strong>. در این مسیر بررسی می‌کنیم این رابطه انسانی در گذر تاریخ چه تغییراتی کرده و امروز با فناوری و ابزارهای مالی به کجا رسیده است.
+            <br /><a href="history.html" class="inline-partner-link" style="display:inline-block; margin-top:0.5rem;">مطالعه روایت کامل ۹ فصل با تصاویر موزه‌ای و منابع معتبر ←</a>
+          </p>
+        </div>
+
+        <div class="evolution-track" role="list" aria-label="خط زمانی تکامل معامله">
+          <div class="evo-node" role="listitem"><span>۰۱</span><h4>مبادله پایاپای و پیمانه</h4><p>دادوستد مستقیم فلز و مس بر پایه نیاز و وزن اولیه در جوامع کهن.</p></div>
+          <div class="evo-node" role="listitem"><span>۰۲</span><h4>سکه، عیار و کاروانسرا</h4><p>مُهر و نشان تاجر برای تضمین خلوص، وزن و امنیت مسیر تجارت.</p></div>
+          <div class="evo-node" role="listitem"><span>۰۳</span><h4>حجره، سیاق و برات</h4><p>پیدایش حواله، اعتبار و شبکه اعتماد در بازار بدون حمل پول نقد.</p></div>
+          <div class="evo-node" role="listitem"><span>۰۴</span><h4>تلگراف، تلفن و فکس</h4><p>سرعت بیشتر در توافق، اما ایجاد شکاف زمانی میان قول و تسویه.</p></div>
+          <div class="evo-node" role="listitem"><span>۰۵</span><h4>اکسل و پیام‌رسان‌ها</h4><p>افزایش حجم استعلام همراه با پراکندگی اسناد و نبود حافظه واحد.</p></div>
+          <div class="evo-node evo-node--accent" role="listitem"><span>۰۶</span><h4>دیجیتالی شدن و بازارگاه</h4><p>کدینگ واحد، احراز هویت، بازرسی، لجستیک و کارتابل متمرکز معاملات.</p></div>
+          <div class="evo-node evo-node--accent" role="listitem"><span>۰۷</span><h4>هوش مصنوعی (AI)</h4><p>تحلیل روند و قیمت، پیش‌بینی تقاضا و اعتبارسنجی هوشمند طرفین.</p></div>
+          <div class="evo-node evo-node--accent" role="listitem"><span>۰۸</span><h4>بلاکچین و توکن‌سازی</h4><p>ردیابی اصالت کالا، قرارداد هوشمند و اسناد غیرقابل تغییر (RWA).</p></div>
+          <div class="evo-node evo-node--final" role="listitem"><span>۰۹</span><h4>ابزار مالی و بستر امن</h4><p>تامین مالی زنجیره‌ای، مدیریت خزانه و معامله امن برای خریدار و فروشنده.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Seasons / 12 Episodes Roadmap -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>سناریوی خط‌به‌خط برنامه‌ها</span>
+            </div>
+            <h2 class="section-title">فهرست ۱۲ قسمت آرتابین تاک</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline-dark btn-sm">مشاهده همه مقالات وبلاگ ←</a>
+        </div>
+
+        <div class="filter-bar" id="formatFilterBar" role="tablist" aria-label="فیلتر قالب آرتابین تاک" style="margin-bottom:0.85rem;">
+          <button class="filter-chip is-active" data-format="all">همه قالب‌ها (پادکست و ویدیوکست)</button>
+          <button class="filter-chip" data-format="podcast">فقط پادکست (صوتی)</button>
+          <button class="filter-chip" data-format="videocast">فقط ویدیوکست (تصویری)</button>
+        </div>
+
+        <div class="filter-bar" id="seasonFilterBar" role="tablist" aria-label="فیلتر فصل‌های آرتابین تاک">
+          <button class="filter-chip is-active" data-season="all">همه فصل‌ها (۱۲)</button>
+          <button class="filter-chip" data-season="s1">فصل اول: کالبدشکافی معامله (۱–۴)</button>
+          <button class="filter-chip" data-season="s2">فصل دوم: تله‌های درون شرکت (۵–۸)</button>
+          <button class="filter-chip" data-season="s3">فصل سوم: سپر دفاعی دیجیتال (۹–۱۲)</button>
+        </div>
+
+        <div class="weekly-archive-grid" id="weeklyArchiveGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script>
+    let activeSeason = 'all';
+    let activeFormat = 'all';
+
+    function renderEpisodes() {
+      const list = WEEKLY_EPISODES.filter(i => {
+        const matchSeason = activeSeason === 'all' || i.season === activeSeason;
+        const matchFormat =
+          activeFormat === 'all' ||
+          i.format === 'both' ||
+          i.format === activeFormat;
+        return matchSeason && matchFormat;
+      });
+      const en = (window.ArtabinI18n && window.ArtabinI18n.getLang() === 'en') || document.documentElement.lang === 'en';
+      const toEnNum = (s) => String(s).replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+      const tr = (s) => (en && window.ArtabinI18n ? window.ArtabinI18n.t(s) : s);
+      document.getElementById('weeklyArchiveGrid').innerHTML = list.map(issue => `
+        <article class="weekly-issue-card">
+          <div class="weekly-issue-card__head">
+            <span class="issue-number">${en ? 'Episode ' + toEnNum(issue.number) + ' · ' + tr(issue.duration) : 'قسمت ' + issue.number + ' · ' + issue.duration}</span>
+            <span class="coat-badge ${issue.format === 'videocast' ? 'coat-tinned' : 'coat-bare'}">${tr(issue.formatLabel)}</span>
+          </div>
+          <div style="font-size:0.78rem; color:var(--text-muted);">${tr(issue.seasonLabel)}</div>
+          ${issue.history ? `<div class="history-angle"><span>${en ? '⏳ Historical Angle:' : '⏳ زاویه تاریخی:'}</span> ${tr(issue.history)}</div>` : ''}
+          <h3>${tr(issue.title)}</h3>
+          <p>${tr(issue.summary)}</p>
+          <a href="episode.html?ep=${issue.number}" class="article-cta">${en ? 'Open Episode Scenario →' : 'مشاهده سناریوی اختصاصی پادکست / ویدیوکست ←'}</a>
+        </article>
+      `).join('');
+    }
+
+    renderEpisodes();
+    if (window.ArtabinI18n && window.ArtabinI18n.onChange) {
+      window.ArtabinI18n.onChange(() => renderEpisodes());
+    }
+
+    document.querySelectorAll('#formatFilterBar .filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#formatFilterBar .filter-chip').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        activeFormat = btn.dataset.format;
+        renderEpisodes();
+      });
+    });
+
+    document.querySelectorAll('#seasonFilterBar .filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#seasonFilterBar .filter-chip').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        activeSeason = btn.dataset.season;
+        renderEpisodes();
+      });
+    });
+
+    const form = document.getElementById('weeklyPageForm');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('weeklyPageEmail').value.trim();
+      document.getElementById('weeklyPageFeedback').textContent = `ایمیل ${email} با موفقیت در آرتابین تاک ثبت شد.`;
+      form.reset();
+    });
+
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => header?.classList.toggle('is-scrolled', window.scrollY > 18));
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); mobileBtn.setAttribute('aria-expanded', 'false'); };
+    mobileBtn?.addEventListener('click', () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); mobileBtn.setAttribute('aria-expanded', 'true'); });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+</body>
+</html>

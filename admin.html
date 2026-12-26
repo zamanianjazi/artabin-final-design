@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>پنل مدیریت محتوا | آرتابین CMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <style>
+    :root {
+      --navy-950: #07101f;
+      --navy-900: #0b1628;
+      --navy-800: #11223d;
+      --navy-700: #1b3152;
+      --copper-500: #c26e2d;
+      --copper-400: #d4894d;
+      --copper-300: #e7b183;
+      --bg: #f4f1ec;
+      --surface: #ffffff;
+      --text: #0f1c30;
+      --muted: #5a6980;
+      --border: rgba(11, 22, 40, 0.1);
+      --danger: #b91c1c;
+      --success: #0f766e;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    html[dir="ltr"] body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .cms-shell {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      min-height: 100vh;
+    }
+    .cms-sidebar {
+      background: linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%);
+      color: #eef2f7;
+      padding: 1.5rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      border-inline-end: 1px solid rgba(194, 110, 45, 0.25);
+    }
+    .cms-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.25rem 0.4rem;
+      text-decoration: none;
+      color: #fff;
+    }
+    .cms-brand-logo {
+      background: #fff;
+      padding: 0.35rem 0.55rem;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+    }
+    .cms-brand-logo img {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+    .cms-nav {
+      display: grid;
+      gap: 0.35rem;
+    }
+    .cms-nav-btn {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      color: rgba(238, 242, 247, 0.78);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.75rem 0.95rem;
+      border-radius: 11px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      text-align: start;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .cms-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+    }
+    .cms-nav-btn.is-active {
+      background: linear-gradient(135deg, rgba(194, 110, 45, 0.26), rgba(212, 137, 77, 0.12));
+      color: var(--copper-300);
+      border: 1px solid rgba(231, 177, 131, 0.35);
+    }
+    .cms-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+    }
+    .cms-sidebar-foot {
+      margin-top: auto;
+      display: grid;
+      gap: 0.55rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cms-main {
+      padding: 1.75rem 2.25rem 3rem;
+      overflow-x: hidden;
+    }
+    .cms-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.75rem;
+    }
+    .cms-topbar h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+    .cms-topbar p {
+      margin: 0.2rem 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .cms-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 0.62rem 1.05rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-copper {
+      background: linear-gradient(135deg, var(--copper-500), var(--copper-400));
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(194, 110, 45, 0.28);
+    }
+    .btn-navy { background: var(--navy-900); color: #fff; }
+    .btn-ghost {
+      background: #fff;
+      color: var(--navy-900);
+      border: 1px solid var(--border);
+    }
+    .btn-danger {
+      background: rgba(185, 28, 28, 0.1);
+      color: var(--danger);
+      border: 1px solid rgba(185, 28, 28, 0.25);
+    }
+    .btn-sm { padding: 0.42rem 0.78rem; font-size: 0.8rem; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.1rem;
+      margin-bottom: 1.75rem;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.35rem;
+      box-shadow: 0 8px 24px rgba(11, 22, 40, 0.04);
+    }
+    .stat-card small {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .stat-card strong {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: var(--navy-900);
+    }
+    .stat-card--accent {
+      background: linear-gradient(145deg, var(--navy-900), var(--navy-800));
+      color: #fff;
+      border-color: rgba(194, 110, 45, 0.35);
+    }
+    .stat-card--accent small { color: var(--copper-300); }
+    .stat-card--accent strong { color: #fff; }
+    .panel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: 0 10px 28px rgba(11, 22, 40, 0.04);
+      margin-bottom: 1.25rem;
+    }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+    .panel-head h2 {
+      margin: 0;
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+    .search-input {
+      padding: 0.58rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #faf9f7;
+      font-family: inherit;
+      font-size: 0.88rem;
+      min-width: 240px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      padding: 0.78rem 0.7rem;
+      border-bottom: 1px solid var(--border);
+      text-align: start;
+      vertical-align: middle;
+    }
+    th {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--muted);
+      background: #faf9f7;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .pill {
+      display: inline-block;
+      padding: 0.2rem 0.58rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: rgba(194, 110, 45, 0.14);
+      color: #9e4e1c;
+      white-space: nowrap;
+    }
+    .pill--navy {
+      background: rgba(11, 22, 40, 0.08);
+      color: var(--navy-800);
+    }
+    .row-actions {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: nowrap;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .field--full { grid-column: 1 / -1; }
+    .field label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy-800);
+    }
+    .field input, .field select, .field textarea {
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid rgba(11, 22, 40, 0.16);
+      font-family: inherit;
+      font-size: 0.9rem;
+      background: #faf9f7;
+      color: var(--text);
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--copper-500);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(194, 110, 45, 0.14);
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 16, 31, 0.68);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 1000;
+    }
+    .modal-backdrop.is-open { display: flex; }
+    .modal-box {
+      background: #fff;
+      border-radius: 18px;
+      width: min(760px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.6rem;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.32);
+    }
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-head h3 { margin: 0; font-size: 1.15rem; font-weight: 800; }
+    .modal-close {
+      border: 0;
+      background: rgba(11, 22, 40, 0.08);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    .modal-foot {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.65rem;
+      margin-top: 1.25rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      inset-inline-start: 1.5rem;
+      background: var(--navy-900);
+      color: #fff;
+      border-inline-start: 4px solid var(--copper-400);
+      padding: 0.8rem 1.2rem;
+      border-radius: 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1200;
+    }
+    .toast.is-show { opacity: 1; transform: translateY(0); }
+    .view { display: none; }
+    .view.is-active { display: block; }
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .quick-link {
+      background: #faf9f7;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      text-decoration: none;
+      color: var(--navy-900);
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .quick-link:hover { border-color: var(--copper-500); transform: translateY(-2px); }
+    .notice-box {
+      background: rgba(194, 110, 45, 0.1);
+      border: 1px solid rgba(194, 110, 45, 0.35);
+      border-radius: 12px;
+      padding: 0.95rem 1.15rem;
+      font-size: 0.88rem;
+      line-height: 1.75;
+      color: #5c2f10;
+      margin-bottom: 1.2rem;
+    }
+    @media (max-width: 960px) {
+      .cms-shell { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .quick-grid, .form-grid { grid-template-columns: 1fr; }
+      .cms-main { padding: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cms-shell">
+    <aside class="cms-sidebar">
+      <a href="index.html" class="cms-brand">
+        <span class="cms-brand-logo"><img id="cmsLogo" src="assets/artabin-logo-fa.png" alt="ARTABIN" /></span>
+      </a>
+      <nav class="cms-nav" aria-label="CMS Menu">
+        <button class="cms-nav-btn is-active" data-view="dashboard"><span data-t="nav_dash">داشبورد مدیریت</span></button>
+        <button class="cms-nav-btn" data-view="articles"><span data-t="nav_art">مقالات وبلاگ</span><span class="cms-badge" id="badgeArticles">0</span></button>
+        <button class="cms-nav-btn" data-view="episodes"><span data-t="nav_ep">آرتابین تاک</span><span class="cms-badge" id="badgeEpisodes">0</span></button>
+        <button class="cms-nav-btn" data-view="magazines"><span data-t="nav_mag">مجله آرتابین</span><span class="cms-badge" id="badgeMagazines">0</span></button>
+        <button class="cms-nav-btn" data-view="settings"><span data-t="nav_set">تنظیمات و تماس</span></button>
+        <button class="cms-nav-btn" data-view="export"><span data-t="nav_exp">خروجی و پشتیبان</span></button>
+      </nav>
+      <div class="cms-sidebar-foot">
+        <button class="btn btn-ghost btn-sm" id="langBtn" type="button" style="justify-content:center;">EN</button>
+        <a href="index.html" class="btn btn-copper btn-sm" style="justify-content:center;" data-t="view_site">مشاهده وب‌سایت ←</a>
+      </div>
+    </aside>
+
+    <main class="cms-main">
+      <div class="cms-topbar">
+        <div>
+          <h1 id="viewTitle" data-t="title_dash">داشبورد کنترل و مدیریت آرتابین</h1>
+          <p id="viewSub" data-t="sub_dash">مدیریت یکپارچه مقالات وبلاگ، آرتابین تاک، شماره‌های مجله و تنظیمات سایت</p>
+        </div>
+        <div class="cms-actions">
+          <button class="btn btn-navy btn-sm" type="button" id="downloadDataJsBtn" data-t="btn_dl_data">دانلود data.js به‌روز</button>
+          <button class="btn btn-copper btn-sm" type="button" id="topAddBtn" data-t="btn_new_art">+ افزودن مقاله جدید</button>
+        </div>
+      </div>
+
+      <!-- DASHBOARD VIEW -->
+      <section class="view is-active" id="view-dashboard">
+        <div class="stats-grid">
+          <div class="stat-card stat-card--accent"><small data-t="stat_art">مقالات وبلاگ</small><strong id="statArticles">0</strong></div>
+          <div class="stat-card"><small data-t="stat_ep">قسمت‌های آرتابین تاک</small><strong id="statEpisodes">0</strong></div>
+          <div class="stat-card"><small data-t="stat_mag">شماره‌های مجله</small><strong id="statMagazines">0</strong></div>
+          <div class="stat-card"><small data-t="stat_sku">کد کالای کاتالوگ مس</small><strong>1,476</strong></div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <h2 data-t="quick_pages">دسترسی سریع به صفحات سایت</h2>
+          </div>
+          <div class="quick-grid">
+            <a href="index.html" class="quick-link" target="_blank"><span data-t="ql_home">صفحه اصلی</span><span>↗</span></a>
+            <a href="about.html" class="quick-link" target="_blank"><span data-t="ql_about">درباره ما</span><span>↗</span></a>
+            <a href="services.html" class="quick-link" target="_blank"><span data-t="ql_services">خدمات ما</span><span>↗</span></a>
+            <a href="products.html" class="quick-link" target="_blank"><span data-t="ql_products">کاتالوگ مس</span><span>↗</span></a>
+            <a href="blog.html" class="quick-link" target="_blank"><span data-t="ql_blog">وبلاگ</span><span>↗</span></a>
+            <a href="contact.html" class="quick-link" target="_blank"><span data-t="ql_contact">تماس با ما</span><span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="notice-box" data-t="cms_note">
+          تمام تغییراتی که در این پنل ثبت می‌کنید بلافاصله در حافظه مرورگر (`localStorage`) ذخیره می‌شود. برای اعمال دائمی روی هاست/فایل‌های سایت، کافی است از دکمه <strong>«دانلود data.js به‌روز»</strong> استفاده کرده و فایل جدید را جایگزین `data.js` در پوشه پروژه کنید.
+        </div>
+      </section>
+
+      <!-- ARTICLES VIEW -->
+      <section class="view" id="view-articles">
+        <div class="panel-card">
+          <div class="panel-head">
+            <h2 data-t="art_list_title">مدیریت مقالات وبلاگ</h2>
+            <div class="cms-actions">
+              <input type="search" class="search-input" id="articleSearch" placeholder="جستجو در عنوان یا دسته..." />
+              <button class="btn btn-copper btn-sm" type="button" onclick="openArticleModal()">+ <span data-t="btn_add">افزودن</span></button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-t="th_title">عنوان</th>
+                  <th data-t="th_cat">دسته‌بندی</th>
+                  <th data-t="th_date">تاریخ</th>
+                  <th data-t="th_read">زمان مطالعه</th>
+                  <th data-t="th_actions">عملیات</th>
+                </tr>
+              </thead>
+              <tbody id="articlesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- EPISODES VIEW -->
+      <section class="view" id="view-episodes">
+        <div class="panel-card">
+          <div class="panel-head">
+            <h2 data-t="ep_list_title">مدیریت قسمت‌های آرتابین تاک</h2>
+            <button class="btn btn-copper btn-sm" type="button" onclick="openEpisodeModal()">+ <span data-t="btn_add_ep">افزودن قسمت</span></button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-t="th_title">عنوان</th>
+                  <th data-t="th_season">فصل</th>
+                  <th data-t="th_format">قالب</th>
+                  <th data-t="th_dur">مدت</th>
+                  <th data-t="th_actions">عملیات</th>
+                </tr>
+              </thead>
+              <tbody id="episodesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- MAGAZINES VIEW -->
+      <section class="view" id="view-magazines">
+        <div class="panel-card">
+          <div class="panel-head">
+            <h2 data-t="mag_list_title">مدیریت شماره‌های مجله آرتابین</h2>
+            <button class="btn btn-copper btn-sm" type="button" onclick="openMagModal()">+ <span data-t="btn_add_mag">افزودن شماره</span></button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-t="th_title">عنوان</th>
+                  <th data-t="th_season">دوره / فصل</th>
+                  <th data-t="th_pages">صفحات</th>
+                  <th data-t="th_actions">عملیات</th>
+                </tr>
+              </thead>
+              <tbody id="magazinesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SETTINGS VIEW -->
+      <section class="view" id="view-settings">
+        <div class="panel-card">
+          <div class="panel-head"><h2 data-t="set_title">اطلاعات تماس و تنظیمات عمومی</h2></div>
+          <form id="settingsForm">
+            <div class="form-grid">
+              <div class="field">
+                <label data-t="set_email">ایمیل رسمی</label>
+                <input type="email" id="setEmail" dir="ltr" />
+              </div>
+              <div class="field">
+                <label data-t="set_phone">شماره تماس</label>
+                <input type="text" id="setPhone" dir="ltr" />
+              </div>
+              <div class="field field--full">
+                <label data-t="set_brand_desc">توضیح کوتاه فوتر (فارسی)</label>
+                <textarea id="setFooterDesc"></textarea>
+              </div>
+              <div class="field field--full">
+                <label data-t="set_brand_desc_en">Footer Description (English)</label>
+                <textarea id="setFooterDescEn" dir="ltr"></textarea>
+              </div>
+              <div class="field field--full">
+                <label data-t="set_about_title">تیتر صفحه درباره ما</label>
+                <input type="text" id="setAboutTitle" />
+              </div>
+            </div>
+            <div style="margin-top:1.15rem;">
+              <button type="submit" class="btn btn-copper" data-t="btn_save">ذخیره تنظیمات</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- EXPORT VIEW -->
+      <section class="view" id="view-export">
+        <div class="panel-card">
+          <div class="panel-head"><h2 data-t="exp_title">خروجی، پشتیبان‌گیری و بازیابی</h2></div>
+          <div class="cms-actions" style="margin-bottom:1.1rem;">
+            <button class="btn btn-copper" type="button" id="expDataJsBtn" data-t="btn_dl_data">دانلود data.js به‌روز</button>
+            <button class="btn btn-navy" type="button" id="expJsonBtn" data-t="btn_dl_json">دانلود پشتیبان JSON</button>
+            <label class="btn btn-ghost" style="cursor:pointer;">
+              <span data-t="btn_imp_json">بازیابی از فایل JSON</span>
+              <input type="file" id="impJsonInput" accept="application/json" hidden />
+            </label>
+            <button class="btn btn-danger" type="button" id="resetDefaultBtn" data-t="btn_reset">بازگردانی به داده اولیه</button>
+          </div>
+          <div class="notice-box" data-t="exp_note">
+            فایل `data.js` دانلودشده را مستقیماً در پوشه اصلی وب‌سایت جایگزین کنید تا تمام تغییرات مقالات، آرتابین تاک و مجله روی نسخه آنلاین منتشر شود.
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="cmsModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">ویرایش</h3>
+        <button type="button" class="modal-close" id="modalClose">&times;</button>
+      </div>
+      <form id="modalForm">
+        <div id="modalFields" class="form-grid"></div>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-ghost" id="modalCancel" data-t="btn_cancel">انصراف</button>
+          <button type="submit" class="btn btn-copper" data-t="btn_save_item">ذخیره تغییرات</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="cmsToast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script>
+    const CMS_KEY = 'artabin_cms_state_v1';
+    const LANG_KEY = 'artabin_lang';
+
+    const T = {
+      fa: {
+        nav_dash: 'داشبورد مدیریت', nav_art: 'مقالات وبلاگ', nav_ep: 'آرتابین تاک',
+        nav_mag: 'مجله آرتابین', nav_set: 'تنظیمات و تماس', nav_exp: 'خروجی و پشتیبان',
+        view_site: 'مشاهده وب‌سایت ←',
+        title_dash: 'داشبورد کنترل و مدیریت آرتابین',
+        sub_dash: 'مدیریت یکپارچه مقالات وبلاگ، آرتابین تاک، شماره‌های مجله و تنظیمات سایت',
+        btn_dl_data: 'دانلود data.js به‌روز', btn_new_art: '+ افزودن مقاله جدید',
+        stat_art: 'مقالات وبلاگ', stat_ep: 'قسمت‌های آرتابین تاک', stat_mag: 'شماره‌های مجله', stat_sku: 'کد کالای کاتالوگ مس',
+        quick_pages: 'دسترسی سریع به صفحات سایت',
+        ql_home: 'صفحه اصلی', ql_about: 'درباره ما', ql_services: 'خدمات ما',
+        ql_products: 'کاتالوگ مس', ql_blog: 'وبلاگ', ql_contact: 'تماس با ما',
+        cms_note: 'تمام تغییراتی که در این پنل ثبت می‌کنید بلافاصله در حافظه مرورگر ذخیره می‌شود. برای اعمال دائمی روی سایت، فایل data.js به‌روز را دانلود و جایگزین فایل قبلی کنید.',
+        art_list_title: 'مدیریت مقالات وبلاگ', ep_list_title: 'مدیریت قسمت‌های آرتابین تاک', mag_list_title: 'مدیریت شماره‌های مجله آرتابین',
+        btn_add: 'افزودن', btn_add_ep: 'افزودن قسمت', btn_add_mag: 'افزودن شماره',
+        th_title: 'عنوان', th_cat: 'دسته‌بندی', th_date: 'تاریخ', th_read: 'زمان مطالعه',
+        th_actions: 'عملیات', th_season: 'فصل / دوره', th_format: 'قالب', th_dur: 'مدت', th_pages: 'صفحات',
+        set_title: 'اطلاعات تماس و تنظیمات عمومی', set_email: 'ایمیل رسمی', set_phone: 'شماره تماس',
+        set_brand_desc: 'توضیح کوتاه فوتر (فارسی)', set_brand_desc_en: 'توضیح کوتاه فوتر (انگلیسی)',
+        set_about_title: 'تیتر صفحه درباره ما', btn_save: 'ذخیره تنظیمات',
+        exp_title: 'خروجی، پشتیبان‌گیری و بازیابی', btn_dl_json: 'دانلود پشتیبان JSON',
+        btn_imp_json: 'بازیابی از فایل JSON', btn_reset: 'بازگردانی به داده اولیه',
+        exp_note: 'فایل data.js دانلودشده را مستقیماً در پوشه اصلی وب‌سایت جایگزین کنید تا تمام تغییرات روی نسخه آنلاین منتشر شود.',
+        btn_cancel: 'انصراف', btn_save_item: 'ذخیره تغییرات',
+        edit: 'ویرایش', del: 'حذف', saved: 'تغییرات با موفقیت ذخیره شد.'
+      },
+      en: {
+        nav_dash: 'Dashboard', nav_art: 'Blog Articles', nav_ep: 'Artabin Talk',
+        nav_mag: 'Artabin Magazine', nav_set: 'Settings & Contact', nav_exp: 'Export & Backup',
+        view_site: 'View Live Site →',
+        title_dash: 'Artabin CMS Control Panel',
+        sub_dash: 'Manage blog articles, Artabin Talk episodes, magazine issues, and site settings',
+        btn_dl_data: 'Download data.js', btn_new_art: '+ New Article',
+        stat_art: 'Blog Articles', stat_ep: 'Talk Episodes', stat_mag: 'Magazine Issues', stat_sku: 'Copper Catalog SKUs',
+        quick_pages: 'Quick Links to Live Pages',
+        ql_home: 'Home Page', ql_about: 'About Us', ql_services: 'Services',
+        ql_products: 'Copper Catalog', ql_blog: 'Blog', ql_contact: 'Contact Us',
+        cms_note: 'All edits are saved immediately in browser storage (localStorage). Download the updated data.js file and replace it in your project folder to publish changes permanently.',
+        art_list_title: 'Manage Blog Articles', ep_list_title: 'Manage Artabin Talk Episodes', mag_list_title: 'Manage Magazine Issues',
+        btn_add: 'Add New', btn_add_ep: 'Add Episode', btn_add_mag: 'Add Issue',
+        th_title: 'Title', th_cat: 'Category', th_date: 'Date', th_read: 'Read Time',
+        th_actions: 'Actions', th_season: 'Season / Issue', th_format: 'Format', th_dur: 'Duration', th_pages: 'Pages',
+        set_title: 'Contact Info & General Settings', set_email: 'Official Email', set_phone: 'Phone Number',
+        set_brand_desc: 'Footer Description (Persian)', set_brand_desc_en: 'Footer Description (English)',
+        set_about_title: 'About Page Headline', btn_save: 'Save Settings',
+        exp_title: 'Export, Backup & Restore', btn_dl_json: 'Download JSON Backup',
+        btn_imp_json: 'Import JSON Backup', btn_reset: 'Reset to Defaults',
+        exp_note: 'Replace data.js in the site root directory with the downloaded file to publish all content updates.',
+        btn_cancel: 'Cancel', btn_save_item: 'Save Changes',
+        edit: 'Edit', del: 'Delete', saved: 'Changes saved successfully.'
+      }
+    };
+
+    const clone = (x) => JSON.parse(JSON.stringify(x));
+    const defaultState = () => ({
+      articles: typeof ARTICLES !== 'undefined' ? clone(ARTICLES) : [],
+      episodes: typeof WEEKLY_EPISODES !== 'undefined' ? clone(WEEKLY_EPISODES) : [],
+      magazines: typeof MAGAZINE_ISSUES !== 'undefined' ? clone(MAGAZINE_ISSUES) : [],
+      settings: {
+        email: 'info@artabin.market',
+        phone: '09126076866',
+        footerDesc: 'بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.',
+        footerDescEn: 'A dedicated platform for transparent metals trading powered by data, financial security, independent inspection, and integrated logistics & warehousing.',
+        aboutTitle: 'آرتابین؛ زیرساختی برای نسل بعدی تجارت صنعتی'
+      }
+    });
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(CMS_KEY);
+        if (raw) return { ...defaultState(), ...JSON.parse(raw) };
+      } catch (_) {}
+      return defaultState();
+    }
+
+    let state = loadState();
+    let lang = localStorage.getItem(LANG_KEY) === 'en' ? 'en' : 'fa';
+    let modalSaveHandler = null;
+
+    function saveState(msg) {
+      localStorage.setItem(CMS_KEY, JSON.stringify(state));
+      renderAll();
+      toast(msg || T[lang].saved);
+    }
+
+    function toast(text) {
+      const el = document.getElementById('cmsToast');
+      el.textContent = text;
+      el.classList.add('is-show');
+      clearTimeout(window._cmsToastTimer);
+      window._cmsToastTimer = setTimeout(() => el.classList.remove('is-show'), 2600);
+    }
+
+    function applyLang() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
+      document.getElementById('langBtn').textContent = lang === 'en' ? 'FA' : 'EN';
+      document.getElementById('cmsLogo').src = lang === 'en' ? 'assets/artabin-logo.png' : 'assets/artabin-logo-fa.png';
+      document.querySelectorAll('[data-t]').forEach(el => {
+        const key = el.getAttribute('data-t');
+        if (T[lang][key]) el.textContent = T[lang][key];
+      });
+      document.getElementById('articleSearch').placeholder = lang === 'en' ? 'Search title or category...' : 'جستجو در عنوان یا دسته...';
+      renderAll();
+    }
+
+    function renderAll() {
+      document.getElementById('badgeArticles').textContent = state.articles.length;
+      document.getElementById('badgeEpisodes').textContent = state.episodes.length;
+      document.getElementById('badgeMagazines').textContent = state.magazines.length;
+      document.getElementById('statArticles').textContent = state.articles.length;
+      document.getElementById('statEpisodes').textContent = state.episodes.length;
+      document.getElementById('statMagazines').textContent = state.magazines.length;
+
+      const q = (document.getElementById('articleSearch').value || '').trim().toLowerCase();
+      const artBody = document.getElementById('articlesTableBody');
+      artBody.innerHTML = state.articles
+        .map((a, idx) => ({ a, idx }))
+        .filter(({ a }) => !q || (a.title || '').toLowerCase().includes(q) || (a.title_en || '').toLowerCase().includes(q) || (a.categoryLabel || '').toLowerCase().includes(q))
+        .map(({ a, idx }) => `
+          <tr>
+            <td><strong>${escapeHtml(lang === 'en' ? (a.title_en || a.title) : a.title)}</strong></td>
+            <td><span class="pill">${escapeHtml(lang === 'en' ? (a.categoryLabel_en || a.categoryLabel) : a.categoryLabel)}</span></td>
+            <td>${escapeHtml(lang === 'en' ? (a.date_en || a.date) : a.date)}</td>
+            <td>${escapeHtml(lang === 'en' ? (a.readTime_en || a.readTime) : a.readTime)}</td>
+            <td><div class="row-actions">
+              <button class="btn btn-ghost btn-sm" onclick="openArticleModal(${idx})">${T[lang].edit}</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteItem('articles', ${idx})">${T[lang].del}</button>
+            </div></td>
+          </tr>`).join('');
+
+      document.getElementById('episodesTableBody').innerHTML = state.episodes.map((e, idx) => `
+        <tr>
+          <td><span class="pill pill--navy">${escapeHtml(e.number)}</span></td>
+          <td><strong>${escapeHtml(e.title)}</strong></td>
+          <td>${escapeHtml(e.seasonLabel || e.season || '')}</td>
+          <td><span class="pill">${escapeHtml(e.formatLabel || e.format || '')}</span></td>
+          <td>${escapeHtml(e.duration || '')}</td>
+          <td><div class="row-actions">
+            <button class="btn btn-ghost btn-sm" onclick="openEpisodeModal(${idx})">${T[lang].edit}</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteItem('episodes', ${idx})">${T[lang].del}</button>
+          </div></td>
+        </tr>`).join('');
+
+      document.getElementById('magazinesTableBody').innerHTML = state.magazines.map((m, idx) => `
+        <tr>
+          <td><span class="pill pill--navy">${escapeHtml(m.number)}</span></td>
+          <td><strong>${escapeHtml(m.title)}</strong></td>
+          <td>${escapeHtml(m.season || '')}</td>
+          <td>${escapeHtml(m.pages || '')}</td>
+          <td><div class="row-actions">
+            <button class="btn btn-ghost btn-sm" onclick="openMagModal(${idx})">${T[lang].edit}</button>
+            <button class="btn btn-danger btn-sm" onclick="deleteItem('magazines', ${idx})">${T[lang].del}</button>
+          </div></td>
+        </tr>`).join('');
+
+      document.getElementById('setEmail').value = state.settings.email || '';
+      document.getElementById('setPhone').value = state.settings.phone || '';
+      document.getElementById('setFooterDesc').value = state.settings.footerDesc || '';
+      document.getElementById('setFooterDescEn').value = state.settings.footerDescEn || '';
+      document.getElementById('setAboutTitle').value = state.settings.aboutTitle || '';
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function openModal(title, html, onSave) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalFields').innerHTML = html;
+      modalSaveHandler = onSave;
+      document.getElementById('cmsModal').classList.add('is-open');
+    }
+
+    function closeModal() {
+      document.getElementById('cmsModal').classList.remove('is-open');
+      modalSaveHandler = null;
+    }
+
+    window.openArticleModal = function(idx) {
+      const isNew = typeof idx !== 'number';
+      const a = isNew ? { id: 'article-' + Date.now(), category: 'market', categoryLabel: 'تحلیل بازار و قیمت', categoryLabel_en: 'Market & Price Analysis', date: 'آذر ۱۴۰۵', date_en: 'Dec 2026', readTime: '۶ دقیقه', readTime_en: '6 min read', image: 'assets/copper-market.jpg', title: '', title_en: '', excerpt: '', excerpt_en: '', author: 'تحریریه آرتابین', author_en: 'Artabin Editorial' } : state.articles[idx];
+      openModal(isNew ? (lang === 'en' ? 'New Blog Article' : 'مقاله جدید') : (lang === 'en' ? 'Edit Blog Article' : 'ویرایش مقاله'), `
+        <div class="field"><label>عنوان (فارسی)</label><input name="title" required value="${escapeHtml(a.title)}" /></div>
+        <div class="field"><label>Title (English)</label><input name="title_en" dir="ltr" value="${escapeHtml(a.title_en)}" /></div>
+        <div class="field"><label>دسته (فارسی)</label><input name="categoryLabel" value="${escapeHtml(a.categoryLabel)}" /></div>
+        <div class="field"><label>Category Key</label><select name="category">
+          ${['market','finance','inspection','logistics','trading','history'].map(k => `<option value="${k}" ${a.category===k?'selected':''}>${k}</option>`).join('')}
+        </select></div>
+        <div class="field"><label>تاریخ (فارسی)</label><input name="date" value="${escapeHtml(a.date)}" /></div>
+        <div class="field"><label>Date (English)</label><input name="date_en" dir="ltr" value="${escapeHtml(a.date_en)}" /></div>
+        <div class="field"><label>زمان مطالعه</label><input name="readTime" value="${escapeHtml(a.readTime)}" /></div>
+        <div class="field"><label>تصویر (Image Path)</label><input name="image" dir="ltr" value="${escapeHtml(a.image || 'assets/copper-market.jpg')}" /></div>
+        <div class="field field--full"><label>خلاصه (فارسی)</label><textarea name="excerpt">${escapeHtml(a.excerpt)}</textarea></div>
+        <div class="field field--full"><label>Excerpt (English)</label><textarea name="excerpt_en" dir="ltr">${escapeHtml(a.excerpt_en)}</textarea></div>
+      `, (fd) => {
+        const updated = { ...a, ...Object.fromEntries(fd.entries()) };
+        if (isNew) state.articles.unshift(updated); else state.articles[idx] = updated;
+        saveState();
+      });
+    };
+
+    window.openEpisodeModal = function(idx) {
+      const isNew = typeof idx !== 'number';
+      const e = isNew ? { number: String(state.episodes.length + 1).padStart(2, '0'), season: 's1', seasonLabel: 'فصل اول · کالبدشکافی معامله', format: 'both', formatLabel: 'پادکست + ویدیوکست', duration: '۳۵ دقیقه', title: '', summary: '', hook: '', history: '', takeaway: '' } : state.episodes[idx];
+      openModal(isNew ? (lang === 'en' ? 'New Episode' : 'قسمت جدید آرتابین تاک') : (lang === 'en' ? 'Edit Episode' : 'ویرایش قسمت'), `
+        <div class="field"><label>شماره قسمت</label><input name="number" required value="${escapeHtml(e.number)}" /></div>
+        <div class="field"><label>مدت زمان</label><input name="duration" value="${escapeHtml(e.duration)}" /></div>
+        <div class="field field--full"><label>عنوان قسمت</label><input name="title" required value="${escapeHtml(e.title)}" /></div>
+        <div class="field"><label>فصل</label><input name="seasonLabel" value="${escapeHtml(e.seasonLabel)}" /></div>
+        <div class="field"><label>قالب</label><input name="formatLabel" value="${escapeHtml(e.formatLabel)}" /></div>
+        <div class="field field--full"><label>خلاصه</label><textarea name="summary">${escapeHtml(e.summary)}</textarea></div>
+        <div class="field field--full"><label>قلاب شروع (Hook)</label><textarea name="hook">${escapeHtml(e.hook)}</textarea></div>
+        <div class="field field--full"><label>زاویه تاریخی</label><input name="history" value="${escapeHtml(e.history)}" /></div>
+      `, (fd) => {
+        const updated = { ...e, ...Object.fromEntries(fd.entries()) };
+        if (isNew) state.episodes.push(updated); else state.episodes[idx] = updated;
+        saveState();
+      });
+    };
+
+    window.openMagModal = function(idx) {
+      const isNew = typeof idx !== 'number';
+      const m = isNew ? { number: '۰۸', season: 'بهار ۱۴۰۶', title: '', subtitle: '', pages: '۶۴ صفحه', image: 'assets/copper-market.jpg', articleId: 'price-vs-total-cost' } : state.magazines[idx];
+      openModal(isNew ? (lang === 'en' ? 'New Magazine Issue' : 'شماره جدید مجله') : (lang === 'en' ? 'Edit Magazine Issue' : 'ویرایش شماره مجله'), `
+        <div class="field"><label>شماره</label><input name="number" required value="${escapeHtml(m.number)}" /></div>
+        <div class="field"><label>فصل / دوره</label><input name="season" value="${escapeHtml(m.season)}" /></div>
+        <div class="field field--full"><label>عنوان شماره</label><input name="title" required value="${escapeHtml(m.title)}" /></div>
+        <div class="field field--full"><label>زیرتیتر / پرونده ویژه</label><textarea name="subtitle">${escapeHtml(m.subtitle)}</textarea></div>
+        <div class="field"><label>تعداد صفحات</label><input name="pages" value="${escapeHtml(m.pages)}" /></div>
+        <div class="field"><label>تصویر جلد</label><input name="image" dir="ltr" value="${escapeHtml(m.image)}" /></div>
+      `, (fd) => {
+        const updated = { ...m, ...Object.fromEntries(fd.entries()) };
+        if (isNew) state.magazines.unshift(updated); else state.magazines[idx] = updated;
+        saveState();
+      });
+    };
+
+    window.deleteItem = function(bucket, idx) {
+      if (!confirm(lang === 'en' ? 'Delete this item?' : 'آیا از حذف این مورد مطمئن هستید؟')) return;
+      state[bucket].splice(idx, 1);
+      saveState();
+    };
+
+    function downloadFile(name, content, type) {
+      const blob = new Blob([content], { type });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportDataJs() {
+      const code = `/* Exported from Artabin CMS Panel */\nconst MARKET_TICKERS = [];\n\nconst ARTICLES = ${JSON.stringify(state.articles, null, 2)};\n\nconst WEEKLY_EPISODES = ${JSON.stringify(state.episodes, null, 2)};\n\nconst MAGAZINE_ISSUES = ${JSON.stringify(state.magazines, null, 2)};\n`;
+      downloadFile('data.js', code, 'text/javascript;charset=utf-8');
+      toast(lang === 'en' ? 'data.js downloaded.' : 'فایل data.js دانلود شد.');
+    }
+
+    document.querySelectorAll('.cms-nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cms-nav-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const v = btn.getAttribute('data-view');
+        document.querySelectorAll('.view').forEach(s => s.classList.remove('is-active'));
+        document.getElementById('view-' + v).classList.add('is-active');
+      });
+    });
+
+    document.getElementById('langBtn').addEventListener('click', () => {
+      lang = lang === 'en' ? 'fa' : 'en';
+      localStorage.setItem(LANG_KEY, lang);
+      applyLang();
+    });
+
+    document.getElementById('articleSearch').addEventListener('input', renderAll);
+    document.getElementById('topAddBtn').addEventListener('click', () => openArticleModal());
+    document.getElementById('modalClose').addEventListener('click', closeModal);
+    document.getElementById('modalCancel').addEventListener('click', closeModal);
+    document.getElementById('cmsModal').addEventListener('click', e => { if (e.target.id === 'cmsModal') closeModal(); });
+    document.getElementById('modalForm').addEventListener('submit', e => {
+      e.preventDefault();
+      if (modalSaveHandler) modalSaveHandler(new FormData(e.target));
+      closeModal();
+    });
+
+    document.getElementById('settingsForm').addEventListener('submit', e => {
+      e.preventDefault();
+      state.settings = {
+        email: document.getElementById('setEmail').value.trim(),
+        phone: document.getElementById('setPhone').value.trim(),
+        footerDesc: document.getElementById('setFooterDesc').value.trim(),
+        footerDescEn: document.getElementById('setFooterDescEn').value.trim(),
+        aboutTitle: document.getElementById('setAboutTitle').value.trim()
+      };
+      saveState();
+    });
+
+    document.getElementById('downloadDataJsBtn').addEventListener('click', exportDataJs);
+    document.getElementById('expDataJsBtn').addEventListener('click', exportDataJs);
+    document.getElementById('expJsonBtn').addEventListener('click', () => {
+      downloadFile('artabin-cms-backup.json', JSON.stringify(state, null, 2), 'application/json;charset=utf-8');
+      toast(lang === 'en' ? 'JSON backup downloaded.' : 'فایل پشتیبان JSON دانلود شد.');
+    });
+    document.getElementById('impJsonInput').addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          state = { ...defaultState(), ...JSON.parse(reader.result) };
+          saveState(lang === 'en' ? 'Backup restored.' : 'پشتیبان با موفقیت بازیابی شد.');
+        } catch (_) {
+          toast(lang === 'en' ? 'Invalid JSON file.' : 'فایل JSON نامعتبر است.');
+        }
+      };
+      reader.readAsText(file);
+    });
+    document.getElementById('resetDefaultBtn').addEventListener('click', () => {
+      if (!confirm(lang === 'en' ? 'Reset all CMS changes to default?' : 'تمام تغییرات به حالت اولیه بازگردد؟')) return;
+      localStorage.removeItem(CMS_KEY);
+      state = defaultState();
+      renderAll();
+      toast(lang === 'en' ? 'Reset complete.' : 'اطلاعات به حالت اولیه بازگشت.');
+    });
+
+    applyLang();
+  </script>
+</body>
+</html>

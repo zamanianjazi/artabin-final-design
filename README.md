@@ -1,2 +1,3 @@
-# artabin-final-design
-ARTABIN website design prototype
+# ARTABIN final design
+
+Static website design prototype.

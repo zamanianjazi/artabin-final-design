@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>وبلاگ | بازارگاه آنلاین فلزات آرتابین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link is-active">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>وبلاگ</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html" class="is-active">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Pure Articles Only -->
+    <section class="section blog-section" id="blog" style="padding-top: 3.5rem; min-height: 75vh;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>آرشیو مقالات و تحلیل‌ها</span>
+            </div>
+            <h1 class="section-title">وبلاگ تخصصی آرتابین</h1>
+          </div>
+          <div class="blog-search-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="blogSearch" placeholder="جستجو در مقالات (مس، بازرسی، اعتبار...)" aria-label="جستجو در مقالات وبلاگ" />
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="فیلتر موضوعی مقالات">
+          <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">همه مقالات</button>
+          <button class="filter-chip" data-filter="market" role="tab" aria-selected="false">تحلیل بازار و قیمت</button>
+          <button class="filter-chip" data-filter="finance" role="tab" aria-selected="false">تامین مالی و اعتبار</button>
+          <button class="filter-chip" data-filter="inspection" role="tab" aria-selected="false">بازرسی و کیفیت</button>
+          <button class="filter-chip" data-filter="logistics" role="tab" aria-selected="false">لجستیک و انبار</button>
+          <button class="filter-chip" data-filter="trading" role="tab" aria-selected="false">اتاق معامله</button>
+          <button class="filter-chip" data-filter="history" role="tab" aria-selected="false">تاریخچه و مستندات</button>
+        </div>
+
+        <div class="editorial-grid" id="articlesGrid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>مقاله‌ای با این فیلتر یا عبارت جستجو پیدا نشد.</p>
+          <button class="btn btn-outline-dark btn-sm" id="resetFiltersBtn">نمایش همه مقالات</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

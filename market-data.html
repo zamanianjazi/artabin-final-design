@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>داده‌های بازار | بازارگاه آنلاین فلزات آرتابین</title>
+  <meta name="description" content="دسترسی به داده‌های به‌روز قیمت و روندهای بازار فلزات پایه از طریق سامانه هوش بازار همکار." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header / Navigation (No Ticker Bar) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>داده‌های بازار</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero subpage-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container subpage-hero__grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>هوش بازار فلزات پایه</span>
+          </div>
+          <h1 class="hero-title">داده‌های به‌روز قیمت و <span class="text-copper-gradient">روندهای بازار</span></h1>
+          <p class="hero-lead">
+            این سرویس از طریق یک پلتفرم تخصصی هوش بازار (Market Intelligence) و تحلیل داده در حوزه <strong>بازار فلزات پایه</strong> و صنایع وابسته ارائه می‌شود و با اتصال آمار قیمت، تغییرات ارزی و اخبار اثرگذار، تصمیم‌سازی سازمانی را دقیق‌تر و مبتنی بر شواهد می‌کند.
+          </p>
+          <div class="hero-actions">
+            <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="btn btn-copper">
+              ورود و تهیه اشتراک داده‌های بازار
+            </a>
+            <a href="login.html" class="btn btn-ghost-light">ورود به بازارگاه آرتابین</a>
+          </div>
+        </div>
+
+        <!-- Subscription Required Gate Card -->
+        <aside class="access-gate-card" aria-label="شرط دسترسی به داده‌های بازار">
+          <div class="access-gate-card__badge">
+            <span>دسترسی نیازمند اشتراک</span>
+          </div>
+          <h3>برای مشاهده قیمت‌های به‌روز و روندهای بازار باید اکانت تهیه کنید</h3>
+          <p>
+            داده‌های لحظه‌ای، نمودارهای روند، گزارش‌های تحلیلی و تغییرات نرخ ارز و بازار فلزات از طریق حساب کاربری فعال در <strong>سامانه تخصصی داده‌های بازار</strong> قابل استفاده است.
+          </p>
+          <ul class="check-list">
+            <li>داده‌ها و گزارش‌های تخصصی بازار فلزات پایه</li>
+            <li>اتصال تغییرات قیمت، نرخ ارز و اخبار اثرگذار</li>
+            <li>دسترسی از طریق پنل وب، اپلیکیشن موبایل و API سازمانی</li>
+          </ul>
+          <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="btn btn-copper btn-block">
+            مشاهده و خرید اشتراک داده‌های بازار ←
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- What Pelenza Provides -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>معرفی مرجع داده</span>
+            </div>
+            <h2 class="section-title">امکانات سامانه هوش بازار فلزات پایه</h2>
+          </div>
+          <p class="section-desc">
+            این سامانه فراتر از اعلام ساده قیمت عمل کرده و داده‌های بازار فلزات پایه را برای تصمیم‌سازی آگاهانه و شفاف یکپارچه می‌کند.
+          </p>
+        </div>
+
+        <div class="pelenza-grid">
+          <div class="pelenza-card">
+            <span class="player-num">۰۱</span>
+            <h4>گزارش‌های بازار و قیمت</h4>
+            <p>انتشار آمار، ارقام و گزارش‌های مرتبط با نوسانات قیمت فلزات پایه و صنعتی همراه با رصد تغییرات ارزی و اخبار اثرگذار.</p>
+          </div>
+          <div class="pelenza-card">
+            <span class="player-num">۰۲</span>
+            <h4>هوش بازار (Market Intelligence)</h4>
+            <p>تحلیل روندها و پیوند دادن داده‌های قیمتی، ارز و رویدادهای بازار برای ارائه تصویر روشن‌تر و قابل اتکا به فعالان صنعت.</p>
+          </div>
+          <div class="pelenza-card">
+            <span class="player-num">۰۳</span>
+            <h4>تصمیم‌سازی سازمانی مبتنی بر شواهد</h4>
+            <p>کمک به واحدهای خرید، فروش، بازرگانی و مالی سازمان‌ها برای درک بهتر تغییرهای بازار و اتخاذ تصمیم‌های دقیق‌تر.</p>
+          </div>
+          <div class="pelenza-card">
+            <span class="player-num">۰۴</span>
+            <h4>وب، اپلیکیشن موبایل و API</h4>
+            <p>ارائه سرویس در قالب پنل تحت وب، اپلیکیشن موبایل و رابط برنامه‌نویسی (API) جهت یکپارچه‌سازی داده‌ها در سیستم‌های سازمانی.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locked Preview Band -->
+    <section class="section services-section">
+      <div class="container">
+        <div class="locked-preview">
+          <div class="locked-preview__visual">
+            <img src="assets/copper-market.jpg" alt="پیش‌نمایش قفل‌شده داده‌های بازار فلزات" />
+            <div class="locked-preview__overlay">
+              <div class="lock-icon" aria-hidden="true">🔒</div>
+              <h3>داشبورد داده‌های به‌روز قیمت و روندها</h3>
+              <p>برای استفاده از داده‌های به‌روز قیمت، نمودارهای روند و گزارش‌های تحلیلی بازار، تهیه اشتراک فعال الزامی است.</p>
+              <div class="locked-preview__actions">
+                <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="btn btn-copper">
+                  ورود و خرید اشتراک داده‌های بازار
+                </a>
+                <a href="login.html" class="btn btn-outline-light">ورود به حساب بازارگاه</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => header?.classList.toggle('is-scrolled', window.scrollY > 18));
+
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+    };
+    mobileBtn?.addEventListener('click', () => {
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      mobileBtn.setAttribute('aria-expanded', 'true');
+    });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>

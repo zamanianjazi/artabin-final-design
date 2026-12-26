@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سوالات متداول (FAQ) | بازارگاه آنلاین فلزات آرتابین</title>
+  <meta name="description" content="پاسخ سوالات متداول خریداران، فروشندگان، تامین‌کنندگان مالی، بازرسان، لجستیک و انبار درباره بازارگاه آرتابین، داده‌های بازار و تامین مالی." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link is-active">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>سوالات متداول</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html" class="is-active">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero subpage-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">صفحه اصلی</a>
+          <span>/</span>
+          <span>سوالات متداول (FAQ)</span>
+        </nav>
+        <h1 class="hero-title">سوالات <span class="text-copper-gradient">متداول</span></h1>
+
+        <div class="faq-search-bar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="search" id="faqSearch" placeholder="سوال خود را جستجو کنید (مثلاً: داده‌های بازار، تامین مالی، بازرسی، ثبت‌نام حقوقی...)" aria-label="جستجو در سوالات متداول" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="faqFilters" role="tablist" aria-label="دسته‌بندی سوالات متداول">
+          <button class="filter-chip is-active" data-cat="all">همه سوالات</button>
+          <button class="filter-chip" data-cat="general">عمومی و ثبت‌نام</button>
+          <button class="filter-chip" data-cat="trading">اتاق معامله</button>
+          <button class="filter-chip" data-cat="data">داده‌های بازار</button>
+          <button class="filter-chip" data-cat="finance">تامین مالی</button>
+          <button class="filter-chip" data-cat="ops">بازرسی، لجستیک و انبار</button>
+          <button class="filter-chip" data-cat="legal">امنیت و قوانین ایران</button>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+
+        <div class="empty-state" id="faqEmpty" hidden>
+          <p>سوالی با این عبارت یا دسته‌بندی یافت نشد.</p>
+          <button class="btn btn-outline-dark btn-sm" id="resetFaqBtn">نمایش همه سوالات</button>
+        </div>
+
+        <div class="inline-cta" style="margin-top: 3rem;">
+          <div>
+            <h4>پاسخ سوال خود را پیدا نکردید؟</h4>
+            <p>تیم پشتیبانی تخصصی آرتابین آماده راهنمایی خریداران، فروشندگان و شرکای عملیاتی است.</p>
+          </div>
+          <a href="contact.html" class="btn btn-copper btn-sm">ارتباط با پشتیبانی</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script>
+    const FAQ_ITEMS_FA = [
+      {
+        cat: 'general',
+        catLabel: 'عمومی و ثبت‌نام',
+        q: 'بازارگاه آنلاین فلزات آرتابین چیست و چه بازیگرانی می‌توانند عضو شوند؟',
+        a: 'آرتابین یک بستر تخصصی برای تجارت شفاف فلزات است که ۶ بازیگر اصلی حقیقی و حقوقی شامل فروشندگان، خریداران، تامین‌کنندگان مالی، شرکت‌های بازرسی و کیفیت، لجستیک و انبارها را در یک اکوسیستم واحد به هم متصل می‌کند.'
+      },
+      {
+        cat: 'general',
+        catLabel: 'عمومی و ثبت‌نام',
+        q: 'برای ثبت‌نام و تایید پروفایل ۳۶۰ حقوقی در ایران چه مدارکی لازم است؟',
+        a: 'برای اشخاص حقوقی معمولاً شناسه ملی، کد اقتصادی، آگهی ثبت و آخرین تغییرات روزنامه رسمی، مدارک هویتی صاحبان امضای مجاز و اطلاعات حساب بانکی شرکت جهت احراز هویت و تسویه مورد نیاز است.'
+      },
+      {
+        cat: 'general',
+        catLabel: 'عمومی و ثبت‌نام',
+        q: 'پروفایل ۳۶۰ اختصاصی چه مزیتی برای کاربران دارد؟',
+        a: 'پروفایل ۳۶۰ تصویری جامع و قابل اتکا از هویت تاییدشده، سوابق معاملاتی، گواهی‌های کیفیت و ظرفیت عملیاتی هر ذینفع ارائه می‌دهد و روند اعتمادسازی، مذاکره و استفاده از تامین مالی را سرعت می‌بخشد.'
+      },
+      {
+        cat: 'trading',
+        catLabel: 'اتاق معامله',
+        q: 'تفاوت میز خرید و فروش در اتاق معامله با مکاتبه و مذاکره اختصاصی چیست؟',
+        a: 'در میز خرید و فروش می‌توانید درخواست‌های خرید یا عرضه‌های تاییدشده را به‌صورت ساختاریافته ثبت و مقایسه کنید. پس از انتخاب پیشنهاد مناسب، مکاتبه و مذاکره اختصاصی در کانال امن برای نهایی کردن شرایط تحویل، بازرسی و پرداخت انجام می‌شود.'
+      },
+      {
+        cat: 'trading',
+        catLabel: 'اتاق معامله',
+        q: 'آیا اطلاعات قیمت‌های پیشنهادی و مذاکرات ما برای رقبا قابل مشاهده است؟',
+        a: 'خیر. مذاکرات اختصاصی، قیمت‌های پیشنهادی و اسناد قراردادی صرفاً برای طرفین مجاز همان پرونده و با کنترل دسترسی مبتنی بر نقش قابل مشاهده است.'
+      },
+      {
+        cat: 'data',
+        catLabel: 'داده‌های بازار',
+        q: 'چگونه به داده‌های به‌روز قیمت و روندهای بازار فلزات دسترسی پیدا کنم؟',
+        a: 'سرویس داده‌های به‌روز قیمت و هوش بازار از طریق <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="inline-partner-link">سامانه تخصصی داده‌های بازار</a> ارائه می‌شود. برای مشاهده قیمت‌های لحظه‌ای و تحلیل روندها، تهیه اشتراک (خرید اکانت) الزامی است.'
+      },
+      {
+        cat: 'data',
+        catLabel: 'داده‌های بازار',
+        q: 'آیا سامانه داده‌های بازار علاوه بر قیمت لحظه‌ای، گزارش و API هم ارائه می‌دهد؟',
+        a: 'بله. این سامانه در حوزه هوش بازار فلزات پایه، گزارش‌های قیمت، تغییرات ارزی، اخبار اثرگذار و تحلیل‌های روند را در قالب پنل وب، اپلیکیشن موبایل و رابط برنامه‌نویسی (API) در اختیار کاربران دارای اشتراک می‌گذارد.'
+      },
+      {
+        cat: 'finance',
+        catLabel: 'تامین مالی',
+        q: 'خدمات تامین مالی در آرتابین چگونه و با همراهی چه ساختاری ارائه می‌شود؟',
+        a: 'تامین مالی زنجیره‌ای و ابزارهای اعتباری دارایی‌محور از طریق بازوهای اعتباری همکار و <a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="inline-partner-link">سامانه تخصصی تامین مالی</a> در اختیار خریداران، فروشندگان و سازمان‌ها قرار می‌گیرد.'
+      },
+      {
+        cat: 'finance',
+        catLabel: 'تامین مالی',
+        q: 'بازوی اعتباری و مالی همکار چه خدماتی برای مدیریت سرمایه در گردش و دارایی‌ها دارد؟',
+        a: 'این زیرساخت دیجیتال و جعبه‌ابزار مالی دارایی‌محور، خدماتی مانند تامین مالی زنجیره‌ای، توکن‌سازی دارایی‌های واقعی (RWA) و مدیریت خزانه و عملیات مالی برای هلدینگ‌ها و شرکای تجاری ارائه می‌دهد.'
+      },
+      {
+        cat: 'ops',
+        catLabel: 'بازرسی، لجستیک و انبار',
+        q: 'بازرسی فنی و کنترل کیفیت محموله پیش از تحویل چگونه انجام می‌شود؟',
+        a: 'شرکت‌های بازرسی مستقل عضو بازارگاه، فرآیند نمونه‌برداری، آنالیز شیمیایی، تطبیق مشخصات فنی و توزین باسکول را انجام داده و گواهی کیفیت را مستقیماً در پوشه متمرکز معامله بارگذاری می‌کنند.'
+      },
+      {
+        cat: 'ops',
+        catLabel: 'بازرسی، لجستیک و انبار',
+        q: 'کارتابل و پوشه متمرکز معاملات شامل چه اسنادی است؟',
+        a: 'تمامی اسناد هر معامله شامل پیش‌فاکتور، قرارداد، تاریخچه مذاکرات، گواهی‌های بازرسی، اسناد تامین مالی، بارنامه‌های لجستیک و رسید انبار به‌صورت منظم در یک پوشه متمرکز بایگانی می‌شود.'
+      },
+      {
+        cat: 'ops',
+        catLabel: 'بازرسی، لجستیک و انبار',
+        q: 'چگونه حمل‌ونقل و نگهداری کالا در انبار هماهنگ می‌شود؟',
+        a: 'پس از نهایی‌سازی معامله، امکان هماهنگی با ناوگان لجستیک تاییدشده و انبارهای عمومی یا اختصاصی برای بارگیری، صدور رسید انبار استاندارد و رهگیری محموله تا مقصد فراهم است.'
+      },
+      {
+        cat: 'legal',
+        catLabel: 'امنیت و قوانین ایران',
+        q: 'جایگاه قانونی داده‌پیام‌ها و قراردادهای دیجیتال در ایران چیست؟',
+        a: 'مطابق قانون تجارت الکترونیک جمهوری اسلامی ایران، داده‌پیام‌ها و سوابق الکترونیکی ثبت‌شده در بسترهای معتبر در چارچوب قوانین کشور دارای اعتبار استناد و نگهداری هستند. همچنین جزئیات محرمانگی در صفحه <a href="privacy.html" class="inline-partner-link">حریم خصوصی</a> درج شده است.'
+      },
+      {
+        cat: 'legal',
+        catLabel: 'امنیت و قوانین ایران',
+        q: 'اگر درباره وزن، کیفیت یا زمان تحویل اختلافی رخ دهد چه سازوکاری وجود دارد؟',
+        a: 'اتکا به گزارش‌های رسمی بازرسی مستقل، تاریخچه ثبت‌شده مکاتبات و اسناد بایگانی‌شده در کارتابل متمرکز معاملات، مرجع شفاف برای بررسی و حل‌وفصل اختلافات پیش از ارجاع به مراجع قانونی است.'
+      }
+    ];
+
+    const FAQ_ITEMS_EN = [
+      { cat: 'general', catLabel: 'General & Onboarding', q: 'What is Artabin and who can join?', a: 'Artabin connects 6 core stakeholder groups—sellers, buyers, financiers, inspection & quality firms, logistics carriers, and warehouses—inside one transparent metals marketplace.' },
+      { cat: 'general', catLabel: 'General & Onboarding', q: 'What documents are needed for corporate 360° onboarding?', a: 'Corporate entities typically submit national ID, economic code, official registration/gazette notices, authorized signatory IDs, and verified bank account details for KYB and settlement.' },
+      { cat: 'general', catLabel: 'General & Onboarding', q: 'What is the benefit of a dedicated 360° profile?', a: 'It presents verified identity, trade track record, quality certificates, and operational capacity in one trusted view—accelerating negotiation and credit access.' },
+      { cat: 'trading', catLabel: 'Trading Room', q: 'How do the Buy/Sell Desk and Private Negotiation differ?', a: 'The Buy/Sell Desk lets you post and compare structured RFQs and offers. Private Negotiation provides a secure channel to finalize delivery, inspection, and payment terms.' },
+      { cat: 'trading', catLabel: 'Trading Room', q: 'Are our quotes and negotiations visible to competitors?', a: 'No. Quotes, negotiations, and contract records are strictly restricted to authorized parties in that deal via role-based access control.' },
+      { cat: 'data', catLabel: 'Market Data', q: 'How do I access live metal prices and market trends?', a: 'Live price data and market intelligence are provided through our <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="inline-partner-link">dedicated market data platform</a>. An active subscription is required to view real-time prices and trends.' },
+      { cat: 'data', catLabel: 'Market Data', q: 'Does the market data platform also offer reports and an API?', a: 'Yes. Subscribers receive base metals reports, FX movements, impactful news, and trend analytics via web dashboard, mobile app, and API.' },
+      { cat: 'finance', catLabel: 'Financing', q: 'How is financing provided on Artabin?', a: 'Supply chain finance and asset-backed credit tools are delivered through partner credit arms and the <a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="inline-partner-link">dedicated financing platform</a>.' },
+      { cat: 'finance', catLabel: 'Financing', q: 'What working capital and asset-backed services are offered?', a: 'The platform provides supply chain finance, real-world asset (RWA) tokenization, and treasury management tools for holdings and trading partners.' },
+      { cat: 'ops', catLabel: 'Inspection, Logistics & Storage', q: 'How does pre-dispatch inspection work?', a: 'Independent inspectors check physical cargo, packaging, specs, weight, and documents—uploading signed certificates straight into the centralized deal folder.' },
+      { cat: 'ops', catLabel: 'Inspection, Logistics & Storage', q: 'What documents live in the centralized deal cartable?', a: 'Proforma invoices, contracts, negotiation logs, inspection reports, financing records, bills of lading, and warehouse receipts—all organized in one folder.' },
+      { cat: 'ops', catLabel: 'Inspection, Logistics & Storage', q: 'How are freight and warehousing coordinated?', a: 'After deal confirmation, verified carriers and warehouses handle loading, standard receipts, and end-to-end shipment tracking to destination.' },
+      { cat: 'legal', catLabel: 'Security & Compliance', q: 'What is the legal standing of digital records and contracts in Iran?', a: 'Under Iran’s E-Commerce Law, electronic data messages and archived records carry legal evidentiary standing. Full details are in our <a href="privacy.html" class="inline-partner-link">Privacy Policy</a>.' },
+      { cat: 'legal', catLabel: 'Security & Compliance', q: 'How are weight, quality, or delivery disputes handled?', a: 'Independent inspection reports, timestamped negotiation logs, and archived deal documents serve as the transparent reference for dispute resolution.' }
+    ];
+
+    let activeCat = 'all';
+    let query = '';
+
+    function isFaqEn() {
+      return (window.ArtabinI18n && window.ArtabinI18n.getLang() === 'en') || document.documentElement.lang === 'en';
+    }
+
+    function renderFaq() {
+      const en = isFaqEn();
+
+      const items = en ? FAQ_ITEMS_EN : FAQ_ITEMS_FA;
+      const list = document.getElementById('faqList');
+      const empty = document.getElementById('faqEmpty');
+      const q = query.trim().toLowerCase();
+      const filtered = items.filter(item => {
+        const matchCat = activeCat === 'all' || item.cat === activeCat;
+        const matchQ = !q || item.q.toLowerCase().includes(q) || item.a.toLowerCase().includes(q) || item.catLabel.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = '';
+        empty.hidden = false;
+        return;
+      }
+
+      empty.hidden = true;
+      list.innerHTML = filtered.map((item, idx) => `
+        <details class="faq-item" ${idx === 0 && activeCat === 'all' && !q ? 'open' : ''}>
+          <summary class="faq-question">
+            <div>
+              <span class="faq-cat-badge">${item.catLabel}</span>
+              <h3>${item.q}</h3>
+            </div>
+            <span class="faq-toggle" aria-hidden="true">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>${item.a}</p>
+          </div>
+        </details>
+      `).join('');
+    }
+
+    renderFaq();
+    if (window.ArtabinI18n && window.ArtabinI18n.onChange) {
+      window.ArtabinI18n.onChange(() => renderFaq());
+    }
+
+    document.querySelectorAll('#faqFilters .filter-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('#faqFilters .filter-chip').forEach(c => c.classList.remove('is-active'));
+        chip.classList.add('is-active');
+        activeCat = chip.dataset.cat;
+        renderFaq();
+      });
+    });
+
+    document.getElementById('faqSearch')?.addEventListener('input', e => {
+      query = e.target.value;
+      renderFaq();
+    });
+
+    document.getElementById('resetFaqBtn')?.addEventListener('click', () => {
+      query = '';
+      document.getElementById('faqSearch').value = '';
+      activeCat = 'all';
+      document.querySelectorAll('#faqFilters .filter-chip').forEach(c => c.classList.toggle('is-active', c.dataset.cat === 'all'));
+      renderFaq();
+    });
+
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => header?.classList.toggle('is-scrolled', window.scrollY > 18));
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); mobileBtn.setAttribute('aria-expanded', 'false'); };
+    mobileBtn?.addEventListener('click', () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); mobileBtn.setAttribute('aria-expanded', 'true'); });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مجله آرتابین | نشریه تحلیلی بازارگاه فلزات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent is-active">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>مجله آرتابین</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html" class="is-active">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero subpage-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container subpage-hero__grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>شماره ویژه زمستان ۱۴۰۵</span>
+          </div>
+          <h1 class="hero-title" id="magHeroTitle">مجله <span class="text-copper-gradient">آرتابین</span></h1>
+          <p class="hero-lead">
+            نشریه تحلیلی ماهانه با پرونده‌های عمیق، گفت‌وگو با مدیران صنعت، بررسی استانداردهای بازرسی کیفیت، تامین مالی زنجیره‌ای و نوآوری در لجستیک و انبارداری فلزات.
+          </p>
+          <form class="newsletter-form" id="magazinePageForm" style="margin-bottom:0.85rem;">
+            <input type="email" id="magazinePageEmail" placeholder="ایمیل برای دریافت شماره‌های ماهانه مجله" required aria-label="نشانی ایمیل برای مجله" />
+            <button type="submit" class="btn btn-copper">عضویت در مجله</button>
+          </form>
+          <p class="form-feedback" id="magazinePageFeedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="mag-feature-card">
+          <img src="assets/copper-market.jpg" alt="روی جلد شماره ۰۷ مجله آرتابین" />
+          <div class="mag-feature-card__overlay">
+            <span class="badge badge-copper">شماره ۰۷ · زمستان ۱۴۰۵</span>
+            <h3>گذار دیجیتال در تجارت فلزات</h3>
+            <p>پرونده ویژه: از پروفایل ۳۶۰ اختصاصی تا انبارداری هوشمند</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>آرشیو دیجیتال نشریه</span>
+            </div>
+            <h2 class="section-title">شماره‌های مجله آرتابین</h2>
+          </div>
+        </div>
+        <div class="mag-shelf-grid" id="magShelfGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script>
+    const track = document.getElementById('tickerTrack');
+    if (track) {
+      const html = MARKET_TICKERS.map(t => `
+        <span class="ticker-item">
+          <strong>${t.name}</strong>
+          <span class="ticker-price">${t.price}</span>
+          <span class="${t.up ? 'ticker-up' : 'ticker-down'}">${t.delta}</span>
+        </span>`).join('');
+      track.innerHTML = html + html;
+    }
+
+    function renderMagazines() {
+      const en = (window.ArtabinI18n && window.ArtabinI18n.getLang() === 'en') || document.documentElement.lang === 'en';
+      document.getElementById('magShelfGrid').innerHTML = MAGAZINE_ISSUES.map(issue => `
+        <article class="mag-issue-card">
+          <div class="mag-issue-card__cover">
+            <img src="${issue.image}" alt="${issue.title}" loading="lazy" />
+            <div class="vis-overlay"></div>
+            <span class="badge badge-glass">${en ? 'Issue ' : 'شماره '}${issue.number} · ${issue.season}</span>
+          </div>
+          <div class="mag-issue-card__body">
+            <h3>${issue.title}</h3>
+            <p>${issue.subtitle}</p>
+            <div class="mag-issue-card__meta">
+              <span>${issue.pages}</span>
+              <a href="article.html?id=${issue.articleId}" class="article-cta">${en ? 'Read Web Edition →' : 'مطالعه نسخه وب ←'}</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+    renderMagazines();
+    if (window.ArtabinI18n && window.ArtabinI18n.onChange) {
+      window.ArtabinI18n.onChange(() => renderMagazines());
+    }
+
+    const magForm = document.getElementById('magazinePageForm');
+    const magFeedback = document.getElementById('magazinePageFeedback');
+    magForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('magazinePageEmail').value.trim();
+      if (!email) return;
+      const en = (window.ArtabinI18n && window.ArtabinI18n.getLang() === 'en') || document.documentElement.lang === 'en';
+      magFeedback.textContent = en
+        ? `Subscribed! Monthly issues will be sent to ${email}.`
+        : `ایمیل ${email} برای دریافت شماره‌های ماهانه مجله آرتابین ثبت شد.`;
+      magForm.reset();
+    });
+
+    function updateMagTitle(lang) {
+      const h1 = document.getElementById('magHeroTitle');
+      if (!h1) return;
+      h1.innerHTML = lang === 'en'
+        ? '<span class="text-copper-gradient">ARTABIN</span> Magazine'
+        : 'مجله <span class="text-copper-gradient">آرتابین</span>';
+    }
+    if (window.ArtabinI18n) {
+      updateMagTitle(window.ArtabinI18n.getLang());
+      window.ArtabinI18n.onChange(updateMagTitle);
+    }
+
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+    };
+    mobileBtn?.addEventListener('click', () => {
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      mobileBtn.setAttribute('aria-expanded', 'true');
+    });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>درباره ما | بازارگاه آنلاین فلزات آرتابین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <style>
+    .about-hero {
+      padding: 4rem 0 3.5rem;
+    }
+    .about-banner-wrap {
+      margin-top: 2rem;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(196, 122, 68, 0.28);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    }
+    .about-banner-wrap img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      display: block;
+    }
+    .about-content-section {
+      padding: 4.5rem 0;
+      background: var(--bg-soft, #f7f4f0);
+    }
+    .about-prose {
+      max-width: 820px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+      line-height: 2;
+      color: #1c2c44;
+    }
+    .about-prose p {
+      margin: 0 0 1.4rem;
+    }
+    .about-inline-figure {
+      margin: 2.25rem 0;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(11, 22, 40, 0.1);
+      background: #fff;
+      box-shadow: 0 14px 36px rgba(11, 22, 40, 0.06);
+    }
+    .about-inline-figure img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+    .about-inline-figure figcaption {
+      padding: 0.9rem 1.25rem;
+      font-size: 0.88rem;
+      color: #4a5a72;
+      text-align: center;
+      background: #fff;
+    }
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      margin-top: 3.25rem;
+    }
+    .about-pillar-card {
+      background: #ffffff;
+      border: 1px solid rgba(11, 22, 40, 0.09);
+      border-radius: 18px;
+      padding: 2rem 1.6rem;
+      box-shadow: 0 12px 30px rgba(11, 22, 40, 0.05);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .about-pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(196, 122, 68, 0.55);
+    }
+    .about-pillar-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: rgba(196, 122, 68, 0.14);
+      color: #b5652d;
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.1rem;
+    }
+    .about-pillar-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #0b1628;
+      margin: 0 0 0.65rem;
+    }
+    .about-pillar-card p {
+      font-size: 0.94rem;
+      line-height: 1.85;
+      color: #43536b;
+      margin: 0;
+    }
+    .about-quote-box {
+      margin-top: 3.25rem;
+      padding: 2.25rem 2rem;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #0b1628 0%, #11223d 100%);
+      border: 1px solid rgba(196, 122, 68, 0.35);
+      text-align: center;
+      color: #f4f6fa;
+    }
+    .about-quote-box p {
+      font-size: clamp(1.1rem, 2vw, 1.38rem);
+      font-weight: 700;
+      line-height: 1.8;
+      margin: 0 0 1.4rem;
+    }
+    @media (max-width: 900px) {
+      .about-pillars {
+        grid-template-columns: 1fr;
+      }
+      .about-content-section {
+        padding: 3rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link is-active">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>درباره ما</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html" class="is-active">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero subpage-hero about-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span id="aboutBadge">درباره آرتابین</span></div>
+        <h1 class="hero-title" id="aboutTitle">آرتابین؛ زیرساختی برای نسل بعدی <span class="text-copper-gradient">تجارت صنعتی</span></h1>
+        <div class="about-banner-wrap">
+          <img src="assets/about_vision_network.jpg" alt="اکوسیستم و شبکه هوشمند تجارت صنعتی آرتابین" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about-content-section">
+      <div class="container">
+        <div id="aboutBodyFa">
+          <div class="about-prose">
+            <p>تجارت صنعتی فقط در لحظه خرید و فروش اتفاق نمی‌افتد. هر معامله از مجموعه‌ای از درخواست‌ها، مکاتبات، پیشنهادها، تأییدها، اسناد، تصمیم‌ها و اقداماتی ساخته می‌شود که میان افراد، سازمان‌ها و سیستم‌های مختلف جریان دارند.</p>
+            <p>امروز بخش قابل‌توجهی از این جریان هنوز میان تماس‌های تلفنی، پیام‌رسان‌ها، فایل‌ها، ایمیل‌ها، سیستم‌های داخلی و حافظه افراد پراکنده است.</p>
+            <figure class="about-inline-figure">
+              <img src="assets/about_trade_stream.jpg" alt="مسیر جریان معامله و تاییدات اسناد در آرتابین" loading="lazy" />
+              <figcaption>شفافیت جریان معامله، مدیریت قراردادها و اعتبارسنجی در یک پلتفرم یکپارچه</figcaption>
+            </figure>
+            <p><strong>آرتابین برای تغییر همین وضعیت شکل گرفته است؛</strong> یک زیرساخت دیجیتال برای مدیریت و اجرای معاملات صنعتی که درخواست، طرفین معامله، اسناد، مکاتبات و مراحل اجرا را در یک جریان قابل مشاهده و قابل پیگیری کنار هم قرار می‌دهد.</p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              </div>
+              <h3>جریان قابل مشاهده</h3>
+              <p>هر درخواست، پیشنهاد، سند و اقدام در مسیر مشخصی قرار می‌گیرد تا وضعیت معامله بدون وابستگی به حافظه افراد قابل مشاهده باشد.</p>
+            </div>
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+              </div>
+              <h3>اعتماد بر پایه سابقه</h3>
+              <p>ثبت تعاملات، اسناد، تأییدها و تصمیم‌ها کمک می‌کند رابطه تجاری به یک سابقه قابل اتکا تبدیل شود.</p>
+            </div>
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+              </div>
+              <h3>دانش برای تصمیم بهتر</h3>
+              <p>هر تعامل و معامله منبعی از تجربه و داده است که به دانش قابل استفاده برای تصمیم‌های تجاری بعدی تبدیل می‌شود.</p>
+            </div>
+          </div>
+
+          <div class="about-quote-box">
+            <p>«ایجاد شفافیت، استانداردسازی و سابقهٔ قابل اتکا در کل چرخهٔ تجارت صنعتی فلزات.»</p>
+            <a href="contact.html" class="btn btn-copper">درخواست جلسه دمو سازمانی</a>
+          </div>
+        </div>
+
+        <div id="aboutBodyEn" hidden>
+          <div class="about-prose">
+            <p>Industrial trade does not happen only at the moment of buying and selling. Every deal is built from a chain of requests, messages, quotes, approvals, documents, decisions, and actions flowing across people, organizations, and systems.</p>
+            <p>Today, a significant part of that flow remains scattered across phone calls, messaging apps, spreadsheets, emails, internal systems, and individual memory.</p>
+            <figure class="about-inline-figure">
+              <img src="assets/about_trade_stream.jpg" alt="Artabin trade workflow and document verification" loading="lazy" />
+              <figcaption>End-to-end deal visibility, contract management, and verification inside one unified platform</figcaption>
+            </figure>
+            <p><strong>Artabin was built to change this reality;</strong> a digital infrastructure for managing and executing industrial transactions that brings requests, counterparties, documents, correspondence, and execution milestones together in one visible, traceable flow.</p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+              </div>
+              <h3>Visible Workflow</h3>
+              <p>Every request, offer, document, and action follows a clear path so deal status stays visible without relying on individual memory.</p>
+            </div>
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+              </div>
+              <h3>Trust Built on Record</h3>
+              <p>Recording interactions, documents, approvals, and decisions turns commercial relationships into reliable, verifiable track records.</p>
+            </div>
+            <div class="about-pillar-card">
+              <div class="about-pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"></path><path d="M6 6h10"></path><path d="M6 10h10"></path></svg>
+              </div>
+              <h3>Knowledge for Better Decisions</h3>
+              <p>Every interaction and transaction is a source of experience and data that turns into actionable intelligence for future deals.</p>
+            </div>
+          </div>
+
+          <div class="about-quote-box">
+            <p>“Building transparency, standardization, and verifiable trust across the entire industrial metals trade cycle.”</p>
+            <a href="contact.html" class="btn btn-copper">Request an Enterprise Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script>
+    function syncAboutLang(lang) {
+      const en = lang === 'en';
+      document.title = en ? 'About Us | Artabin B2B Metals Marketplace' : 'درباره ما | بازارگاه آنلاین فلزات آرتابین';
+      document.getElementById('aboutBadge').textContent = en ? 'About Artabin' : 'درباره آرتابین';
+      document.getElementById('aboutTitle').innerHTML = en
+        ? 'Artabin; Infrastructure for the Next Generation of <span class="text-copper-gradient">Industrial Trade</span>'
+        : 'آرتابین؛ زیرساختی برای نسل بعدی <span class="text-copper-gradient">تجارت صنعتی</span>';
+      document.getElementById('aboutBodyFa').hidden = en;
+      document.getElementById('aboutBodyEn').hidden = !en;
+    }
+
+    if (window.ArtabinI18n) {
+      syncAboutLang(window.ArtabinI18n.getLang());
+      window.ArtabinI18n.onChange(syncAboutLang);
+    }
+
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+    };
+    mobileBtn?.addEventListener('click', () => {
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      mobileBtn.setAttribute('aria-expanded', 'true');
+    });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قسمت و سناریوی آرتابین تاک | پادکست و ویدیوکست</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent is-active">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>آرتابین تاک</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html" class="is-active">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero subpage-hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">صفحه اصلی</a>
+          <span>/</span>
+          <a href="weekly.html">آرتابین تاک</a>
+          <span>/</span>
+          <span id="epCrumb">قسمت ۰۱</span>
+        </nav>
+
+        <div class="article-hero__grid">
+          <div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.85rem;">
+              <span class="badge badge-copper" id="epFormatBadge">پادکست + ویدیوکست</span>
+              <span class="badge badge-glass" id="epSeasonBadge">فصل اول</span>
+              <span class="badge badge-glass" id="epDurationBadge">۳۶ دقیقه</span>
+            </div>
+            <h1 class="article-hero__title" id="epTitle">در حال بارگذاری...</h1>
+            <p class="article-hero__excerpt" id="epSummary"></p>
+
+            <!-- Minimalist Media Player Preview -->
+            <div class="ep-player" role="region" aria-label="پیش‌نمایش پخش پادکست و ویدیوکست">
+              <button type="button" class="ep-play-btn" id="epPlayBtn" aria-label="پخش نمونه">▶</button>
+              <div class="ep-player__meta">
+                <strong id="epPlayerLabel">نسخه صوتی (پادکست) · آماده انتشار پس از ضبط</strong>
+                <div class="ep-bar"><span id="epBarFill"></span></div>
+              </div>
+              <span class="ep-player__time" id="epDurationText">۳۶:۰۰</span>
+            </div>
+          </div>
+
+          <div class="article-hero__media">
+            <img id="epHeroImg" src="assets/copper-market.jpg" alt="تصویر قسمت آرتابین تاک" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container article-layout">
+        <aside class="article-sidebar">
+          <div class="sidebar-box">
+            <h4>بخش‌های سناریوی این قسمت</h4>
+            <ul class="toc-list">
+              <li><a href="#ep-hook">قلاب شروع</a></li>
+              <li><a href="#ep-history">زاویه تاریخی</a></li>
+              <li><a href="#ep-segments">ساختار و زمان‌بندی ضبط</a></li>
+              <li><a href="#ep-questions">پرسش‌های کلیدی مصاحبه</a></li>
+              <li><a href="#ep-takeaway">معیار عملی پایان برنامه</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h4>رفتن به سایر قسمت‌ها</h4>
+            <div style="display:flex; flex-direction:column; gap:0.55rem;">
+              <a href="episode.html" id="prevEpLink" class="btn btn-outline-dark btn-sm btn-block">قسمت قبلی</a>
+              <a href="episode.html" id="nextEpLink" class="btn btn-navy btn-sm btn-block">قسمت بعدی</a>
+              <a href="weekly.html" class="btn btn-outline-dark btn-sm btn-block">همه ۱۲ قسمت</a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="article-content">
+          <section class="prose-section" id="ep-hook">
+            <h2>قلاب شروع (Hook)</h2>
+            <blockquote class="editorial-quote" id="epHookText"></blockquote>
+          </section>
+
+          <section class="prose-section" id="ep-history">
+            <h2>زاویه تاریخی و سیر تطور این قسمت</h2>
+            <div class="takeaways-box" style="margin-bottom:0;">
+              <p id="epHistoryText" style="margin:0; font-weight:600; color:var(--navy-900);"></p>
+            </div>
+          </section>
+
+          <section class="prose-section" id="ep-segments">
+            <h2>ساختار و زمان‌بندی ضبط</h2>
+            <div class="segment-list" id="epSegments"></div>
+          </section>
+
+          <section class="prose-section" id="ep-questions">
+            <h2>پرسش‌های کلیدی مصاحبه با مهمانان</h2>
+            <ul class="policy-list" id="epQuestions"></ul>
+          </section>
+
+          <section class="prose-section" id="ep-takeaway">
+            <div class="inline-cta">
+              <div>
+                <h4>معیار عملی پایان برنامه</h4>
+                <p id="epTakeawayText" style="color:#fff; font-size:1rem; font-weight:600; margin-top:0.35rem;"></p>
+              </div>
+              <a href="weekly.html" class="btn btn-copper btn-sm">بازگشت به آرتابین تاک</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const epNum = params.get('ep') || '۰۱';
+    let idx = WEEKLY_EPISODES.findIndex(e => e.number === epNum);
+    if (idx === -1) idx = 0;
+    const ep = WEEKLY_EPISODES[idx];
+
+    document.title = `قسمت ${ep.number}: ${ep.title} | آرتابین تاک`;
+    document.getElementById('epCrumb').textContent = `قسمت ${ep.number}`;
+    document.getElementById('epFormatBadge').textContent = ep.formatLabel;
+    document.getElementById('epSeasonBadge').textContent = ep.seasonLabel;
+    document.getElementById('epDurationBadge').textContent = ep.duration;
+    document.getElementById('epTitle').textContent = `قسمت ${ep.number}: ${ep.title}`;
+    document.getElementById('epSummary').textContent = ep.summary;
+    document.getElementById('epHeroImg').src = ep.image;
+    document.getElementById('epHeroImg').alt = ep.title;
+    document.getElementById('epDurationText').textContent = ep.duration;
+    document.getElementById('epHookText').textContent = ep.hook;
+    document.getElementById('epHistoryText').textContent = ep.history;
+    document.getElementById('epTakeawayText').textContent = ep.takeaway;
+
+    document.getElementById('epSegments').innerHTML = ep.segments.map(s => `
+      <div class="segment-row">
+        <span class="sku-code">${s.time}</span>
+        <span>${s.label}</span>
+      </div>`).join('');
+
+    document.getElementById('epQuestions').innerHTML = ep.questions.map(q => `<li>${q}</li>`).join('');
+
+    const prev = WEEKLY_EPISODES[(idx - 1 + WEEKLY_EPISODES.length) % WEEKLY_EPISODES.length];
+    const next = WEEKLY_EPISODES[(idx + 1) % WEEKLY_EPISODES.length];
+    document.getElementById('prevEpLink').href = `episode.html?ep=${prev.number}`;
+    document.getElementById('prevEpLink').textContent = `→ قسمت قبلی (${prev.number})`;
+    document.getElementById('nextEpLink').href = `episode.html?ep=${next.number}`;
+    document.getElementById('nextEpLink').textContent = `قسمت بعدی (${next.number}) ←`;
+
+    // Simulated play toggle
+    const playBtn = document.getElementById('epPlayBtn');
+    const barFill = document.getElementById('epBarFill');
+    let playing = false;
+    playBtn.addEventListener('click', () => {
+      playing = !playing;
+      playBtn.textContent = playing ? '❚❚' : '▶';
+      barFill.style.width = playing ? '35%' : '0%';
+      document.getElementById('epPlayerLabel').textContent = playing
+        ? 'در حال پیش‌نمایش پلیر (فایل صوتی/تصویری پس از ضبط بارگذاری می‌شود)'
+        : `${ep.formatLabel} · آماده انتشار پس از ضبط`;
+    });
+
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => header?.classList.toggle('is-scrolled', window.scrollY > 18));
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => { drawer.classList.remove('is-open'); drawer.setAttribute('aria-hidden', 'true'); mobileBtn.setAttribute('aria-expanded', 'false'); };
+    mobileBtn?.addEventListener('click', () => { drawer.classList.add('is-open'); drawer.setAttribute('aria-hidden', 'false'); mobileBtn.setAttribute('aria-expanded', 'true'); });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>

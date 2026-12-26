@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ورود به بازارگاه | آرتابین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body class="page-login">
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-outline-light btn-sm">بازگشت به وبلاگ</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>ورود به بازارگاه</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main class="auth-shell">
+    <div class="container auth-grid">
+      <!-- Visual / Value Side -->
+      <section class="auth-showcase">
+        <img src="assets/finance-navy.jpg" alt="فضای معماری سورمه‌ای و مسی بازارگاه آرتابین" class="auth-showcase__img" />
+        <div class="auth-showcase__overlay" aria-hidden="true"></div>
+        <div class="auth-showcase__content">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>پلتفرم معاملاتی B2B و B2C فلزات</span>
+          </div>
+          <h1>ورود به اتاق معامله و <span class="text-copper-gradient">پروفایل ۳۶۰</span> اختصاصی</h1>
+          <p>
+            با ورود به بازارگاه آرتابین، به میز خرید و فروش، خدمات تامین مالی، بازرسی مستقل، هماهنگی لجستیک و انبار، و پوشه متمرکز معاملات دسترسی دارید.
+          </p>
+          <div class="auth-trust-row">
+            <div><strong>۶</strong><span>نقش اکوسیستم</span></div>
+            <div><strong>۹</strong><span>خدمت یکپارچه</span></div>
+            <div><strong>۲۴/۷</strong><span>پشتیبانی تخصصی</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Form Side -->
+      <section class="auth-card">
+        <div class="auth-card__head">
+          <h2>ورود / ثبت‌نام در بازارگاه</h2>
+          <p>ابتدا نوع کاربری و نقش خود در زنجیره فلزات را انتخاب کنید.</p>
+        </div>
+
+        <!-- Real / Legal Switch -->
+        <div class="segmented" role="group" aria-label="نوع شخصیت">
+          <button type="button" class="segmented-btn is-active" data-entity="legal">شخصیت حقوقی</button>
+          <button type="button" class="segmented-btn" data-entity="natural">شخصیت حقیقی</button>
+        </div>
+
+        <!-- 6 Stakeholder Roles -->
+        <label class="field-label">نقش اصلی شما در بازارگاه</label>
+        <div class="role-grid" id="roleGrid">
+          <button type="button" class="role-pill is-active" data-role="خریدار">خریدار</button>
+          <button type="button" class="role-pill" data-role="فروشنده">فروشنده</button>
+          <button type="button" class="role-pill" data-role="تامین‌کننده مالی">تامین‌کننده مالی</button>
+          <button type="button" class="role-pill" data-role="بازرسی و کیفیت">بازرسی و کیفیت</button>
+          <button type="button" class="role-pill" data-role="لجستیک">لجستیک</button>
+          <button type="button" class="role-pill" data-role="انبار">انبار</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form">
+          <div class="field-group">
+            <label for="mobileInput" class="field-label">شماره همراه یا ایمیل سازمانی</label>
+            <input type="text" id="mobileInput" class="field-input" placeholder="مثال: 0912xxxxxxx یا name@company.ir" required />
+          </div>
+
+          <div class="field-group" id="companyField">
+            <label for="companyInput" class="field-label">نام شرکت / سازمان (اختیاری در این اتود)</label>
+            <input type="text" id="companyInput" class="field-input" placeholder="مثال: صنایع مس و فولاد ..." />
+          </div>
+
+          <button type="submit" class="btn btn-copper btn-block">دریافت کد یک‌بارمصرف و ورود</button>
+        </form>
+
+        <div class="pelenza-login-notice" role="note" aria-label="اطلاعیه دسترسی به داده‌های بازار">
+          <strong>دسترسی به داده‌های به‌روز قیمت و روندهای بازار</strong>
+          <p>
+            برای استفاده از داده‌های لحظه‌ای قیمت و روندهای بازار فلزات، تهیه اشتراک (خرید اکانت) الزامی است. این سرویس از طریق <strong>سامانه تخصصی هوش بازار</strong> ارائه می‌شود.
+          </p>
+          <div class="pelenza-login-links">
+            <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer">ورود و خرید اشتراک داده‌های بازار ←</a>
+            <a href="market-data.html">آشنایی با داده‌های بازار</a>
+          </div>
+        </div>
+
+        <p class="auth-note">
+          با ورود به آرتابین، <a href="privacy.html">سیاست حریم خصوصی</a> و قوانین امنیتی بازارگاه را می‌پذیرید.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const toast = document.getElementById('toast');
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3600);
+    }
+
+    let selectedEntity = 'حقوقی';
+    let selectedRole = 'خریدار';
+
+    document.querySelectorAll('.segmented-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.segmented-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const isLegal = btn.dataset.entity === 'legal';
+        selectedEntity = isLegal ? 'حقوقی' : 'حقیقی';
+        document.getElementById('companyField').style.display = isLegal ? 'block' : 'none';
+      });
+    });
+
+    document.querySelectorAll('.role-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.role-pill').forEach(p => p.classList.remove('is-active'));
+        pill.classList.add('is-active');
+        selectedRole = pill.dataset.role;
+      });
+    });
+
+    document.getElementById('loginForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const contact = document.getElementById('mobileInput').value.trim();
+      showToast(`کد ورود برای ${contact} (نقش: ${selectedRole} · شخصیت ${selectedEntity}) در اتود شبیه‌سازی شد.`);
+    });
+
+    const drawer = document.getElementById('mobileDrawer');
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const closeDrawer = () => {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      mobileBtn.setAttribute('aria-expanded', 'false');
+    };
+    mobileBtn?.addEventListener('click', () => {
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      mobileBtn.setAttribute('aria-expanded', 'true');
+    });
+    document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+    drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+  </script>
+  <script src="i18n.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+</body>
+</html>

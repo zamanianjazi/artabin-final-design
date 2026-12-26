@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آرتابین | وبلاگ، آرتابین تاک و مجله تخصصی بازارگاه فلزات</title>
+  <meta name="description" content="وبلاگ و رسانه تخصصی بازارگاه آنلاین خرید و فروش فلزات آرتابین — تحلیل قیمت، تامین مالی، بازرسی و کیفیت، لجستیک و انبارداری." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Primary Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Brand Wordmark -->
+      <a href="#top" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action CTA + Mobile Toggle -->
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm" id="loginCta">
+          <span>ورود به بازارگاه</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+            <polyline points="10 17 5 12 10 7"/>
+            <line x1="15" y1="12" x2="5" y2="12"/>
+          </svg>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>بازارگاه آنلاین فلزات</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Multi-Slide Deal Lifecycle Hero Slider (RFQ -> Delivery) -->
+    <section class="hero-slider-section" aria-label="چرخه معامله از RFQ تا Delivery">
+      <div class="container">
+        <div class="slider-header-row">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span>بازارگاه آنلاین خرید و فروش فلزات آرتابین</span>
+            </div>
+            <h1>چرخه کامل معامله از <span class="text-copper-gradient">احراز هویت تا Delivery</span></h1>
+          </div>
+          <div class="slider-controls" aria-label="کنترل اسلایدر">
+            <button type="button" class="slider-btn" id="sliderPrev" aria-label="اسلاید قبلی">→</button>
+            <button type="button" class="slider-btn" id="sliderNext" aria-label="اسلاید بعدی">←</button>
+          </div>
+        </div>
+
+        <!-- Stage Tabs -->
+        <div class="stage-tabs" role="tablist" aria-label="مراحل معامله">
+          <button type="button" class="stage-tab is-active" role="tab" aria-selected="true">
+            <span>۰۱ · Verification</span>
+            <strong>احراز هویت</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۲ · RFQ</span>
+            <strong>ثبت استعلام خرید</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۳ · Negotiation</span>
+            <strong>مذاکره اختصاصی</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۴ · Financing</span>
+            <strong>تامین مالی و اعتبار</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۵ · Inspection</span>
+            <strong>بازرسی و کیفیت</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۶ · Warehousing</span>
+            <strong>انبار و رسید</strong>
+          </button>
+          <button type="button" class="stage-tab" role="tab" aria-selected="false">
+            <span>۰۷ · Delivery</span>
+            <strong>لجستیک و تحویل</strong>
+          </button>
+        </div>
+
+        <!-- Slider Viewport -->
+        <div class="deal-slider" id="dealSlider">
+          <!-- Slide 1: Verification (KYC / KYB) -->
+          <article class="deal-slide is-active">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۱ از ۷ · Verification</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>احراز هویت و اعتبارسنجی · #KYC-1405-018</span></div>
+                  <span class="ui-pill">تاییدشده · پروفایل ۳۶۰</span>
+                </div>
+                <div class="ui-grid-3" style="margin-bottom:0.85rem;">
+                  <div class="ui-card ui-card--highlight"><small>هویت حقیقی / حقوقی</small><strong>بررسی کد ملی و شناسه</strong><span class="ui-sub">تطبیق با مستندات رسمی</span></div>
+                  <div class="ui-card"><small>کد اقتصادی و روزنامه</small><strong>اعتبارسنجی مجوز فعالیت</strong><span class="ui-sub">تایید صاحبان امضای مجاز</span></div>
+                  <div class="ui-card"><small>نقش در بازارگاه</small><strong>خریدار / فروشنده / همکار</strong><span class="ui-sub">سطح دسترسی تعریف‌شده</span></div>
+                </div>
+                <div class="ui-list-row"><span><strong>وضعیت حساب کاربری</strong> · مجاز به ثبت درخواست خرید (RFQ) و ورود به اتاق معامله</span><span class="ui-pill ui-pill--copper">آماده شروع معامله</span></div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>احراز هویت و تشکیل پروفایل ۳۶۰ اختصاصی</h2>
+                <p>پیش از ثبت هرگونه درخواست خرید، هویت حقیقی یا حقوقی، مجوزها و سطح دسترسی طرفین احراز و تایید می‌شود.</p>
+              </div>
+              <a href="login.html" class="btn btn-copper btn-sm">ورود و احراز هویت ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 2: RFQ -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۲ از ۷ · RFQ</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>درخواست خرید · #RFQ-1405-418</span></div>
+                  <span class="ui-pill ui-pill--copper">ثبت استاندارد</span>
+                </div>
+                <div class="ui-grid-3" style="margin-bottom:0.85rem;">
+                  <div class="ui-card ui-card--highlight"><small>کد کالا / محصول</small><strong>33001 · مفتول مس 8mm</strong><span class="ui-sub">گروه: مفتول مس (Cu-ETP)</span></div>
+                  <div class="ui-card"><small>پوشش و استاندارد</small><strong>بدون پوشش / کلاف</strong><span class="ui-sub">گواهی آنالیز الزامی</span></div>
+                  <div class="ui-card"><small>مقدار و محل تحویل</small><strong>۲۵ تن · انبار تهران</strong><span class="ui-sub">تحویل: ۷ روز کاری</span></div>
+                </div>
+                <div class="ui-list-row"><span><strong>33260</strong> · سیم تابیده قلع‌اندود 120 mm² (37 رشته)</span><span class="ui-pill">آماده ارسال به میز فروش</span></div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>ثبت دقیق درخواست خرید و استعلام (RFQ)</h2>
+                <p>ثبت آنلاین کد کالا، سایز، تعداد رشته، پوشش و تناژ مورد نیاز در سامانه بازارگاه.</p>
+              </div>
+              <a href="products.html" class="btn btn-copper btn-sm">مشاهده کاتالوگ مس ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 2: Negotiation -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۳ از ۷ · Negotiation</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>اتاق معامله · مقایسه پیشنهادهای تاییدشده</span></div>
+                  <span class="ui-pill">کانال امن و محرمانه</span>
+                </div>
+                <div class="ui-list-row"><span><strong>تامین‌کننده A</strong> · تحویل ۵ روزه · بازرسی مستقل</span><span class="ui-pill">پیشنهاد برگزیده</span></div>
+                <div class="ui-list-row"><span><strong>تامین‌کننده B</strong> · تحویل ۸ روزه · تسویه مرحله‌ای</span><span class="ui-pill ui-pill--copper">در حال مذاکره</span></div>
+                <div class="ui-list-row"><span><strong>تامین‌کننده C</strong> · تحویل ۱۲ روزه · انبار اصفهان</span><span style="font-size:0.76rem; color:var(--text-on-dark-muted);">آرشیو شده</span></div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>مذاکره اختصاصی در بستر سامانه دیجیتال</h2>
+                <p>بررسی و مقایسه آنلاین پیشنهادها و ثبت تاریخچه مذاکرات در کانال امن سامانه.</p>
+              </div>
+              <a href="services.html" class="btn btn-copper btn-sm">آشنایی با اتاق معامله ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 3: Financing -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۴ از ۷ · Financing</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>تامین مالی و مدیریت اعتبار معامله</span></div>
+                  <span class="ui-pill ui-pill--copper">تایید اعتباری</span>
+                </div>
+                <div class="ui-grid-2">
+                  <div class="ui-card">
+                    <small>سقف اعتبار فعال پرونده</small>
+                    <strong>۷۵٪ پوشش اعتباری معامله</strong>
+                    <div class="ui-meter"><span style="width:75%;"></span></div>
+                    <span class="ui-sub">بر پایه پروفایل ۳۶۰ و رسید انبار دیجیتال</span>
+                  </div>
+                  <div class="ui-card ui-card--highlight">
+                    <small>ابزارهای مالی فعال</small>
+                    <strong>تسویه مرحله‌ای · RWA</strong>
+                    <span class="ui-sub">مدیریت سرمایه در گردش و خزانه</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>تامین مالی با ابزارهای دیجیتال</h2>
+                <p>مدیریت اعتبار، تسهیل سرمایه در گردش و پیگیری وضعیت مالی از طریق ابزارهای دیجیتال همکار.</p>
+              </div>
+              <a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="btn btn-copper btn-sm">سامانه تامین مالی ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 4: Inspection -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۵ از ۷ · Inspection</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>چک‌لیست بازرسی فیزیکی کالا و اسناد</span></div>
+                  <span class="ui-pill">تایید‌شده توسط بازرس</span>
+                </div>
+                <div class="ui-grid-2">
+                  <div>
+                    <div class="ui-list-row"><span>تطبیق بسته‌بندی، کلاف و برچسب‌گذاری</span><span class="ui-check">✓ تایید</span></div>
+                    <div class="ui-list-row"><span>توزین باسکول و تطابق وزن تحویلی</span><span class="ui-check">✓ تایید</span></div>
+                    <div class="ui-list-row"><span>کنترل مدارک، فاکتور و گواهی کیفیت</span><span class="ui-check">✓ تایید</span></div>
+                  </div>
+                  <div class="ui-card ui-card--highlight">
+                    <small>گزارش رسمی بازرسی</small>
+                    <strong>#INS-1405-204</strong>
+                    <span class="ui-sub">بارگذاری‌شده در کارتابل متمرکز معامله</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>بازرسی فیزیکی کالا، بسته‌بندی و اسناد تحویل</h2>
+                <p>بررسی حضوری بازرس، کنترل کیفیت و بسته‌بندی، تطبیق اسناد و مدارک و تایید جنس تحویلی.</p>
+              </div>
+              <a href="services.html" class="btn btn-copper btn-sm">خدمات بازرسی ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 5: Warehousing -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۶ از ۷ · Warehousing</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>موجودی انبارش محصولات مس · #WR-1405-092</span></div>
+                  <span class="ui-pill">رسید انبار صادر شد</span>
+                </div>
+                <div class="ui-grid-3">
+                  <div class="ui-card ui-card--highlight"><small>بسته‌های کاتد مس</small><strong>۴۲ تن · سوله A2</strong><span class="ui-sub">بسته‌بندی تسمه‌کشی‌شده</span></div>
+                  <div class="ui-card"><small>کلاف مفتول 8mm</small><strong>۲۸ تن · سوله B1</strong><span class="ui-sub">آماده بارگیری</span></div>
+                  <div class="ui-card"><small>قرقره سیم و هادی</small><strong>۱۵ تن · سوله C4</strong><span class="ui-sub">کنترل رطوبت ✓</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>انبارش محصولات فلزی و به‌ویژه مس</h2>
+                <p>نگهداری استاندارد بسته‌های کاتد، مفتول و سیم مس در انبارهای تاییدشده با رسید دیجیتال.</p>
+              </div>
+              <a href="services.html" class="btn btn-copper btn-sm">خدمات انبار و کارتابل ←</a>
+            </div>
+          </article>
+
+          <!-- Slide 6: Delivery -->
+          <article class="deal-slide">
+            <div class="deal-slide__media deal-slide__media--ui">
+              <span class="deal-slide__stage-badge">مرحله ۷ از ۷ · Delivery</span>
+              <div class="stage-ui-shell">
+                <div class="ui-topbar">
+                  <div class="ui-title"><span class="ui-dot"></span><span>اعزام ناوگان و رهگیری حمل · #DLV-883</span></div>
+                  <span class="ui-pill ui-pill--copper">در حال ارسال</span>
+                </div>
+                <div class="ui-grid-2">
+                  <div class="ui-card"><small>مشخصات محموله</small><strong>تریلی کفی · کلاف و بسته مس</strong><span class="ui-sub">بارنامه دیجیتال و بیمه حمل فعال</span></div>
+                  <div class="ui-card ui-card--highlight"><small>وضعیت تحویل</small><strong>۷۵٪ مسیر طی شده</strong><span class="ui-sub">هماهنگ با انبار مقصد</span></div>
+                </div>
+                <div class="ui-route">
+                  <div class="ui-route-node"><strong>مبدا (انبار مرجع)</strong>بارگیری شد ✓</div>
+                  <div class="ui-route-line"></div>
+                  <div class="ui-route-node"><strong>مقصد (کارخانه خریدار)</strong>تحویل نهایی</div>
+                </div>
+              </div>
+            </div>
+            <div class="deal-slide__caption">
+              <div>
+                <h2>لجستیک، رهگیری و تحویل نهایی (Delivery)</h2>
+                <p>برنامه‌ریزی ناوگان حمل، رهگیری مسیر تا انبار خریدار و نهایی‌سازی بی‌دردسر تسویه و تحویل.</p>
+              </div>
+              <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه ←</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-dots" id="sliderDots" aria-label="نشانگر اسلایدها"></div>
+      </div>
+    </section>
+
+    <!-- v2 Section: Problem (Scattered vs Unified Deal File) -->
+    <section class="section v2-problem-section" id="problem" aria-label="مسئله بازار سنتی فلزات">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>مسئله اصلی بازار فلزات</span>
+            </div>
+            <h2 class="section-title">اطلاعات معامله کم نیست؛ فقط هیچ‌وقت یک‌جا نیست.</h2>
+          </div>
+          <p class="section-desc">
+            استعلام، مذاکره، پیش‌فاکتور، اسناد پرداخت و پیگیری تحویل میان تماس، پیام‌رسان، ایمیل، فایل و ERP پخش است و تیم‌ها تصویر مشترکی از وضعیت معامله ندارند.
+          </p>
+        </div>
+
+        <div class="v2-vs-grid">
+          <div class="v2-panel">
+            <h3>امروز: پراکنده و وابسته به افراد</h3>
+            <p>تصمیم‌گیری و پیگیری میان ابزارهای جدا از هم می‌چرخد و حافظه معامله گم می‌شود.</p>
+            <div class="v2-chip-cloud">
+              <span class="v2-chip">تماس تلفنی</span>
+              <span class="v2-chip">پیام‌رسان</span>
+              <span class="v2-chip">ایمیل</span>
+              <span class="v2-chip">فایل اکسل</span>
+              <span class="v2-chip">ERP</span>
+              <span class="v2-chip">اسناد پرداخت</span>
+              <span class="v2-chip">اسناد حمل</span>
+              <span class="v2-chip">اطلاعات وابسته به افراد</span>
+            </div>
+          </div>
+
+          <div class="v2-panel v2-panel--brand">
+            <h3>با آرتابین: یک پروندهٔ مشترک</h3>
+            <p>آرتابین در کنار ERP و سیستم‌های موجود کار می‌کند و کل معامله را در یک مسیر قابل دفاع یکپارچه می‌سازد.</p>
+            <div class="v2-chip-cloud">
+              <span class="v2-chip v2-chip--unified">رابطه و احراز</span>
+              <span class="v2-chip v2-chip--unified">پیشنهاد و RFQ</span>
+              <span class="v2-chip v2-chip--unified">سفارش رسمی</span>
+              <span class="v2-chip v2-chip--unified">اسناد و بازرسی</span>
+              <span class="v2-chip v2-chip--unified">پرداخت و اعتبار</span>
+              <span class="v2-chip v2-chip--unified">تحویل و لجستیک</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- v2 Section: 4-Phase Visual Trade Flow -->
+    <section class="section services-section" id="flow" aria-label="چهار فاز مسیر معامله">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>مسیر اجرایی معامله</span>
+            </div>
+            <h2 class="section-title">یک معامله را از اول تا آخر دنبال کنید.</h2>
+          </div>
+          <p class="section-desc">
+            چهار فاز و یک پروندهٔ مشترک؛ نمونهٔ جریان معاملهٔ محصولات پایهٔ مس (انواع سیم، مفتول و هادی) از احراز طرفین تا تحویل و تسویه.
+          </p>
+        </div>
+
+        <div class="v2-flow-grid">
+          <article class="v2-flow-card">
+            <img src="assets/flow-phase-1-identity.png" alt="ورود، احراز هویت و نقش‌ها" loading="lazy" />
+            <div class="v2-flow-card__body">
+              <span class="v2-flow-card__step">فاز ۰۱ · هویت و نقش</span>
+              <h4>ورود، احراز و رابطه</h4>
+              <p>احراز شرکت و نماینده مجاز، تعریف نقش‌ها و انتقال شناخت طرف تجاری از ذهن افراد به پروفایل سازمانی.</p>
+            </div>
+          </article>
+
+          <article class="v2-flow-card">
+            <img src="assets/flow-phase-2-rfq.png" alt="کاتالوگ استاندارد و ثبت RFQ" loading="lazy" />
+            <div class="v2-flow-card__body">
+              <span class="v2-flow-card__step">فاز ۰۲ · نیاز و استعلام</span>
+              <h4>کالا، نیاز و RFQ</h4>
+              <p>ثبت نیاز با کد استاندارد کاتالوگ مس و فهرست کوتاه تأمین‌کنندگان بر اساس انطباق فنی و اعتبار.</p>
+            </div>
+          </article>
+
+          <article class="v2-flow-card">
+            <img src="assets/flow-phase-3-quote.png" alt="مقایسه پیشنهادها و سفارش" loading="lazy" />
+            <div class="v2-flow-card__body">
+              <span class="v2-flow-card__step">فاز ۰۳ · مذاکره</span>
+              <h4>پیشنهاد، مذاکره و سفارش</h4>
+              <p>مقایسه پیشنهادها در قالب واحد، ثبت نسخه‌دار شرایط و تبدیل توافق معتبر به سفارش رسمی.</p>
+            </div>
+          </article>
+
+          <article class="v2-flow-card">
+            <img src="assets/flow-phase-4-delivery.png" alt="اسناد، پرداخت و تحویل" loading="lazy" />
+            <div class="v2-flow-card__body">
+              <span class="v2-flow-card__step">فاز ۰۴ · اجرا و تسویه</span>
+              <h4>اسناد، پرداخت و تحویل</h4>
+              <p>قرارداد، پرداخت، گواهی کیفیت (COA)، بازرسی و حمل در همان پرونده تا تحویل نهایی و تصمیم بعدی.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Focus: Blog Section (Benchmarked against Metalshub & Metalbook) -->
+    <section class="section blog-section" id="blog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>آرشیو مقالات و تحلیل‌ها</span>
+            </div>
+            <h2 class="section-title">وبلاگ تخصصی آرتابین</h2>
+          </div>
+          <div class="blog-search-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search" id="blogSearch" placeholder="جستجو در مقالات (مس، بازرسی، اعتبار...)" aria-label="جستجو در مقالات وبلاگ" />
+          </div>
+        </div>
+
+        <!-- Category Filter Chips (Blog Written Articles ONLY — Weekly separated to weekly.html) -->
+        <div class="filter-bar" role="tablist" aria-label="فیلتر موضوعی مقالات">
+          <button class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">همه مقالات</button>
+          <button class="filter-chip" data-filter="market" role="tab" aria-selected="false">تحلیل بازار و قیمت</button>
+          <button class="filter-chip" data-filter="finance" role="tab" aria-selected="false">تامین مالی و اعتبار</button>
+          <button class="filter-chip" data-filter="inspection" role="tab" aria-selected="false">بازرسی و کیفیت</button>
+          <button class="filter-chip" data-filter="logistics" role="tab" aria-selected="false">لجستیک و انبار</button>
+          <button class="filter-chip" data-filter="trading" role="tab" aria-selected="false">اتاق معامله</button>
+          <button class="filter-chip" data-filter="history" role="tab" aria-selected="false">تاریخچه و مستندات</button>
+        </div>
+
+        <!-- Editorial Asymmetric Grid -->
+        <div class="editorial-grid" id="articlesGrid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>مقاله‌ای با این فیلتر یا عبارت جستجو پیدا نشد.</p>
+          <button class="btn btn-outline-dark btn-sm" id="resetFiltersBtn">نمایش همه مقالات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Editorial Showcase: Artabin Talk & Artabin Magazine -->
+    <section class="section editorial-band" id="weekly">
+      <div class="container">
+        <div class="dual-showcase">
+          <!-- Artabin Talk (Audio & Video Series) -->
+          <div class="weekly-panel">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span>پادکست و ویدیوکست تخصصی</span>
+            </div>
+            <h3>آرتابین تاک</h3>
+            <p>
+              گفتگوهای صمیمی، بی‌پرده و تاریخی با خریداران، فروشندگان و مدیران مالی صنعت فلزات؛ کالبدشکافی معامله واقعی، ریسک چک و اعتبار، نوسان ارز، کدینگ و بستر امن معامله.
+            </p>
+            <ul class="check-list">
+              <li>روایت‌های مستند از تاریخ معامله تا ابزارهای امروز</li>
+              <li>۱۲ قسمت تخصصی در قالب پادکست (صوتی) و ویدیوکست (تصویری)</li>
+              <li>هر قسمت با یک معیار عملی برای مدیر خرید، فروش و مالی</li>
+            </ul>
+            <form class="newsletter-form" id="weeklyForm">
+              <input type="email" id="weeklyEmail" placeholder="ایمیل برای اطلاع از انتشار قسمت جدید" required aria-label="نشانی ایمیل" />
+              <button type="submit" class="btn btn-copper">اطلاع‌رسانی قسمت جدید</button>
+            </form>
+            <p class="form-feedback" id="weeklyFeedback" role="status" aria-live="polite"></p>
+            <div style="margin-top: 0.75rem;">
+              <a href="weekly.html" class="read-link">مشاهده همه قسمت‌های آرتابین تاک ←</a>
+            </div>
+          </div>
+
+          <!-- Artabin Magazine -->
+          <div class="magazine-panel" id="magazine">
+            <div class="magazine-cover has-cover-img">
+              <img src="assets/copper-market.jpg" alt="جلد مجله آرتابین شماره ۰۷" />
+              <div class="vis-overlay vis-overlay--cover" aria-hidden="true"></div>
+              <div class="mag-cover__top">
+                <span>مجله آرتابین</span>
+                <span>شماره ۰۷ · زمستان ۱۴۰۵</span>
+              </div>
+              <div class="mag-cover__bottom">
+                <strong>گذار دیجیتال در تجارت فلزات</strong>
+                <small>پرونده ویژه: از پروفایل ۳۶۰ تا انبارداری هوشمند</small>
+              </div>
+            </div>
+            <div class="magazine-info">
+              <span class="badge badge-outline-copper">نشریه تحلیلی ماهانه</span>
+              <h3>مجله آرتابین</h3>
+              <p>
+                پرونده‌های عمیق، گفت‌وگو با مدیران صنعت، بررسی فناوری‌های بازرسی کیفیت و گزارش‌های میدانی از لجستیک و تامین مالی بازارگاه.
+              </p>
+              <form class="newsletter-form" id="magazineForm" style="margin-bottom:0.85rem;">
+                <input type="email" id="magazineEmail" placeholder="ایمیل برای دریافت شماره‌های ماهانه مجله" required aria-label="نشانی ایمیل برای مجله" />
+                <button type="submit" class="btn btn-copper btn-sm">عضویت در مجله</button>
+              </form>
+              <p class="form-feedback" id="magazineFeedback" role="status" aria-live="polite" style="margin-bottom:0.65rem;"></p>
+              <a href="magazine.html" class="btn btn-outline-light btn-sm">مشاهده شماره‌های مجله ←</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / 6 Core Ecosystem Players -->
+    <section class="section players-section" id="stakeholders">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>ذینفعان حقیقی و حقوقی</span>
+            </div>
+            <h2 class="section-title">بازیگران اصلی بازارگاه آرتابین</h2>
+          </div>
+          <p class="section-desc">
+            یک اکوسیستم متصل که تمام حلقه‌های زنجیره ارزش فلزات را در یک فضای امن، شفاف و استاندارد به هم پیوند می‌دهد.
+          </p>
+        </div>
+
+        <div class="players-grid" id="playersGrid">
+          <div class="player-card is-selected" data-player="sellers">
+            <span class="player-num">۰۱</span>
+            <h4>فروشندگان</h4>
+            <p>تولیدکنندگان، کارخانه‌ها و بازرگانان دارای موجودی تاییدشده با دسترسی مستقیم به میز فروش.</p>
+          </div>
+          <div class="player-card" data-player="buyers">
+            <span class="player-num">۰۲</span>
+            <h4>خریداران</h4>
+            <p>صنایع مصرف‌کننده، پیمانکاران و خریداران عمده با امکان استعلام سریع، مقایسه و مذاکره اختصاصی.</p>
+          </div>
+          <div class="player-card" data-player="finance">
+            <span class="player-num">۰۳</span>
+            <h4><a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="inline-partner-link">تامین‌کنندگان مالی</a></h4>
+            <p>بازوهای اعتباری، بانک‌ها و زیرساخت‌های مالی دارایی‌محور برای تامین سرمایه در گردش، مدیریت خزانه و پوشش ریسک معامله.</p>
+          </div>
+          <div class="player-card" data-player="inspection">
+            <span class="player-num">۰۴</span>
+            <h4>بازرسی و کیفیت</h4>
+            <p>شرکت‌های بازرسی مستقل جهت تایید مشخصات فنی، آنالیز شیمیایی، وزن و صدور گواهی کیفیت.</p>
+          </div>
+          <div class="player-card" data-player="logistics">
+            <span class="player-num">۰۵</span>
+            <h4>لجستیک</h4>
+            <p>ناوگان و شرکت‌های حمل‌ونقل برای برنامه‌ریزی بارگیری، رهگیری محموله و تحویل ایمن.</p>
+          </div>
+          <div class="player-card" data-player="warehouse">
+            <span class="player-num">۰۶</span>
+            <h4>انبار</h4>
+            <p>انبارهای عمومی و اختصاصی با ثبت موجودی، رسید انبار معتبر و مدیریت تحویل کالا.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Buyers vs Sellers Value Proposition -->
+    <section class="section role-benefits-section" id="buyers-sellers" aria-label="خدمات اختصاصی خریداران و فروشندگان">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>ارزش پیشنهادی تفکیک‌شده</span>
+            </div>
+            <h2 class="section-title">خدمات و ویژگی‌های اختصاصی خریداران و فروشندگان</h2>
+          </div>
+          <p class="section-desc">
+            امکانات بازارگاه آرتابین دقیقاً متناسب با نیاز عملیاتی و دغدغه تجاری هر سمت معامله طراحی شده است.
+          </p>
+        </div>
+
+        <div class="role-benefits-grid">
+          <div class="role-benefit-card role-benefit-card--buyers">
+            <div class="role-benefit-head">
+              <h3>برای خریداران</h3>
+              <span class="role-benefit-badge">میز خرید</span>
+            </div>
+            <p class="role-benefit-sub">خرید مطمئن، مقایسه شفاف پیشنهادها و مدیریت کامل تامین مواد اولیه در یک بستر استاندارد.</p>
+            <ul class="role-benefit-list">
+              <li><span class="rb-check">✓</span><div><strong>ثبت سریع استعلام خرید (RFQ)</strong><span class="rb-desc">انتخاب دقیق کد کالا، سایز، پوشش، تناژ و زمان تحویل از کاتالوگ استاندارد.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>دسترسی به تامین‌کنندگان احرازهویت‌شده</strong><span class="rb-desc">بررسی سابقه، مجوزها و پروفایل ۳۶۰ فروشندگان پیش از شروع مذاکره.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>مقایسه ساختاریافته پیشنهادها</strong><span class="rb-desc">بررسی هم‌زمان قیمت، شرایط تسویه، بازرسی و زمان تحویل در یک جدول واحد.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>بازرسی فنی و تامین مالی زنجیره‌ای</strong><span class="rb-desc">تایید کیفیت پیش از حمل و استفاده از ابزارهای اعتباری برای مدیریت نقدینگی.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>کارتابل متمرکز اسناد و رهگیری تحویل</strong><span class="rb-desc">نگهداری پیش‌فاکتور، گواهی بازرسی، رسید انبار و بارنامه در یک پوشه قابل پیگیری.</span></div></li>
+            </ul>
+            <div class="role-benefit-foot">
+              <a href="login.html" class="btn btn-copper btn-sm">شروع به‌عنوان خریدار ←</a>
+            </div>
+          </div>
+
+          <div class="role-benefit-card role-benefit-card--sellers">
+            <div class="role-benefit-head">
+              <h3>برای فروشندگان</h3>
+              <span class="role-benefit-badge">میز فروش</span>
+            </div>
+            <p class="role-benefit-sub">دسترسی مستقیم به تقاضای واقعی صنعت، مدیریت حرفه‌ای مذاکرات و کاهش ریسک وصول و تسویه.</p>
+            <ul class="role-benefit-list">
+              <li><span class="rb-check">✓</span><div><strong>دریافت مستقیم تقاضای احرازهویت‌شده</strong><span class="rb-desc">مشاهده استعلام‌های واقعی و هدفمند خریداران معتبر صنعتی بدون اتلاف زمان.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>مدیریت موجودی و عرضه در میز فروش</strong><span class="rb-desc">معرفی ساختاریافته محصولات، استانداردها، پوشش‌ها و ظرفیت تحویل قابل ارائه.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>مکاتبه و مذاکره امن و اختصاصی</strong><span class="rb-desc">تبادل محرمانه شرایط تجاری، قیمت و ثبت کامل تاریخچه توافق‌ها با هر مشتری.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>پشتیبانی مالی، انبار و لجستیک</strong><span class="rb-desc">کاهش ریسک اعتباری معامله و هماهنگی حمل و رسید انبار با شرکای تاییدشده.</span></div></li>
+              <li><span class="rb-check">✓</span><div><strong>ساخت سابقه معتبر تجاری</strong><span class="rb-desc">تبدیل هر معامله موفق به اعتبار قابل استناد در پروفایل ۳۶۰ اختصاصی سازمان.</span></div></li>
+            </ul>
+            <div class="role-benefit-foot">
+              <a href="login.html" class="btn btn-copper btn-sm">شروع به‌عنوان فروشنده ←</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 Marketplace Services Bento Grid -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>زیرساخت و ابزارهای معاملاتی</span>
+            </div>
+            <h2 class="section-title">خدمات یکپارچه بازارگاه</h2>
+          </div>
+          <a href="services.html" class="btn btn-navy btn-sm">مشاهده صفحه خدمات ←</a>
+        </div>
+
+        <div class="services-bento">
+          <div class="service-card service-card--featured">
+            <span class="service-icon">⇄</span>
+            <h4>اتاق معامله شامل میز خرید و فروش</h4>
+            <p>محیط تخصصی کشف قیمت، ثبت درخواست خرید و عرضه، تطبیق سفارش‌ها و نهایی‌سازی معامله در لحظه.</p>
+            <a href="login.html" class="card-link-row">ورود به اتاق معامله <span>←</span></a>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">◫</span>
+            <h4><a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="inline-partner-link">داده‌های به‌روز قیمت و روندهای بازار</a></h4>
+            <p>نمودارهای تاریخی، شاخص‌های مرجع، هوش بازار فلزات پایه و گزارش‌های تحلیلی برای تصمیم‌گیری دقیق‌تر.</p>
+            <a href="https://pelenza.ir" target="_blank" rel="noopener noreferrer" class="card-link-row">دسترسی به سامانه داده‌های بازار <span>←</span></a>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">◈</span>
+            <h4><a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="inline-partner-link">تامین مالی و بازوهای اعتباری</a></h4>
+            <p>زیرساخت دیجیتال و جعبه‌ابزار مالی دارایی‌محور برای تامین مالی زنجیره‌ای، مدیریت سرمایه در گردش، توکن‌سازی دارایی‌های واقعی (RWA) و مدیریت خزانه.</p>
+            <a href="https://vakarno.com" target="_blank" rel="noopener noreferrer" class="card-link-row">دسترسی به سامانه تامین مالی <span>←</span></a>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">◎</span>
+            <h4>پروفایل ۳۶۰ اختصاصی</h4>
+            <p>تصویر کامل از اعتبار، سوابق معاملاتی، گواهی‌ها و ظرفیت عملیاتی هر ذینفع.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">✎</span>
+            <h4>مکاتبه و مذاکره اختصاصی</h4>
+            <p>کانال امن برای تبادل شرایط تجاری، پیش‌فاکتور و ثبت تاریخچه مذاکرات هر معامله.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">⛨</span>
+            <h4>خدمات بازرسی و کیفیت</h4>
+            <p>هماهنگی نمونه‌برداری، آنالیز و صدور گزارش استاندارد پیش از تسویه و حمل.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">⬡</span>
+            <h4>خدمات لجستیک و انبار</h4>
+            <p>رزرو حمل، نگهداری در انبارهای تاییدشده و رهگیری شفاف تا مقصد نهایی.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">⌘</span>
+            <h4>کانال‌های ارتباطی یکپارچه</h4>
+            <p>اعلان‌های هوشمند، پیام‌رسانی ساختاریافته و دسترسی سریع به تیم پشتیبانی.</p>
+          </div>
+          <div class="service-card">
+            <span class="service-icon">▤</span>
+            <h4>کارتابل و پوشه متمرکز معاملات</h4>
+            <p>آرشیو منظم تمام اسناد، قراردادها، بارنامه‌ها، رسیدها و گواهی‌های بازرسی در یک پوشه.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Strip (Placeholder ready for next iteration) -->
+    <section class="section products-strip" id="products">
+      <div class="container">
+        <div class="products-inner">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span>دسته‌بندی محصولات</span>
+            </div>
+            <h3>محصولات پایه مس در بازارگاه</h3>
+          </div>
+          <div class="product-pills">
+            <a href="products.html" class="product-pill">انواع مفتول مسی (Cu-ETP / Cu-OF)</a>
+            <a href="products.html" class="product-pill">سیم مس آنیل‌شده و سخت</a>
+            <a href="products.html" class="product-pill">سیم مس لاکی و قلع‌اندود</a>
+            <a href="products.html" class="product-pill">هادی مسی هم‌مرکز تابیده</a>
+            <a href="products.html" class="product-pill">هادی انعطاف‌پذیر و ارت</a>
+            <a href="products.html" class="product-pill">شینه و تسمه مسی</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- v2 Section: 5-Step Onboarding Strip -->
+    <section class="section editorial-band" id="start" aria-label="پنج گام شروع همکاری">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              <span>شروع همکاری سازمانی</span>
+            </div>
+            <h2 class="section-title" style="color:#fff;">با یک جریان واقعی معامله شروع کنید، نه با پیاده‌سازی فرسایشی.</h2>
+          </div>
+          <p class="section-desc" style="color:var(--text-on-dark-muted);">
+            یک سناریوی مشخص خرید یا فروش مبنا قرار می‌گیرد؛ نقش‌ها، داده‌ها و فرایند دقیقاً با ساختار تجاری شما تنظیم می‌شود و نقش بروکر حذف نمی‌شود.
+          </p>
+        </div>
+
+        <div class="v2-steps-grid">
+          <div class="v2-step"><span>۰۱</span><h4>تعریف جریان واقعی</h4><p>یک سناریو، مراحل، استثناها و نقاط تصمیم.</p></div>
+          <div class="v2-step"><span>۰۲</span><h4>نقش‌ها و دسترسی</h4><p>کاربران، نمایندگان مجاز و حدود اختیار.</p></div>
+          <div class="v2-step"><span>۰۳</span><h4>ساختاردهی داده</h4><p>مشخصات کالا، کدگذاری و شرایط تجاری.</p></div>
+          <div class="v2-step"><span>۰۴</span><h4>اتصال به سیستم‌ها</h4><p>تبادل داده با ERP، مالی، تأمین و دادهٔ قیمت.</p></div>
+          <div class="v2-step"><span>۰۵</span><h4>راه‌اندازی نخستین فرایند</h4><p>اجرای واقعی، آموزش تیم و بازخورد.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marketplace Entry CTA Band -->
+    <section class="section cta-section" id="marketplace-login">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>آماده ورود به بازارگاه آرتابین هستید؟</h2>
+            <p>به شبکه فروشندگان، خریداران، تامین‌کنندگان مالی، بازرسان، لجستیک و انبارهای تاییدشده بپیوندید.</p>
+          </div>
+          <div class="cta-box__actions">
+            <a href="login.html" class="btn btn-copper">ورود به بازارگاه</a>
+            <a href="contact.html" class="btn btn-outline-light">درخواست دمو و مشاوره</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal (Interactive preview for the Blog) -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="بستن پنجره">&times;</button>
+      <div class="modal-meta" id="modalMeta"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <span class="modal-author" id="modalAuthor"></span>
+        <button class="btn btn-navy btn-sm" id="modalCloseFooter">بستن مقاله</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

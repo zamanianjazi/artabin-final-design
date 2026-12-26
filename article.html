@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطالعه مقاله | وبلاگ تخصصی آرتابین</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="assets/artabin-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body class="page-article">
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="آرتابین - صفحه اصلی">
+        <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی وب‌سایت">
+        <ul class="nav-list">
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="index.html#stakeholders" class="nav-link">فعالان بازارگاه</a></li>
+          <li><a href="services.html" class="nav-link">خدمات ما</a></li>
+          <li><a href="products.html" class="nav-link">محصولات</a></li>
+          <li><a href="blog.html" class="nav-link is-active">وبلاگ</a></li>
+          <li><a href="weekly.html" class="nav-link nav-link--accent">آرتابین تاک</a></li>
+          <li><a href="magazine.html" class="nav-link nav-link--accent">مجله آرتابین</a></li>
+          <li><a href="faq.html" class="nav-link">سوالات متداول</a></li>
+          <li><a href="privacy.html" class="nav-link">حریم خصوصی</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <span class="brand-text"><strong>آرتابین</strong><small>بازارگاه آنلاین فلزات</small></span>
+        <button class="drawer-close" id="mobileDrawerClose" aria-label="بستن منو">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="about.html">درباره ما</a></li>
+        <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+        <li><a href="services.html">خدمات ما</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="blog.html" class="is-active">وبلاگ</a></li>
+        <li><a href="weekly.html">آرتابین تاک</a></li>
+        <li><a href="magazine.html">مجله آرتابین</a></li>
+        <li><a href="faq.html">سوالات متداول</a></li>
+        <li><a href="privacy.html">حریم خصوصی</a></li>
+        <li><a href="contact.html">تماس با ما</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-copper btn-block">ورود به بازارگاه</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Article Hero Header -->
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a href="index.html">صفحه اصلی</a>
+          <span>/</span>
+          <a href="blog.html">وبلاگ</a>
+          <span>/</span>
+          <span id="artCategoryCrumb">تحلیل بازار و قیمت</span>
+        </nav>
+
+        <div class="article-hero__grid">
+          <div>
+            <span class="badge badge-copper" id="artCategoryBadge">تحلیل بازار و قیمت</span>
+            <h1 class="article-hero__title" id="artTitle">در حال بارگذاری مقاله...</h1>
+            <p class="article-hero__excerpt" id="artExcerpt"></p>
+            <div class="article-byline">
+              <div class="byline-author">
+                <div class="author-avatar" aria-hidden="true">آ</div>
+                <div>
+                  <strong id="artAuthor">تیم پژوهش بازار آرتابین</strong>
+                  <small id="artAuthorRole">تحلیلگر ارشد</small>
+                </div>
+              </div>
+              <div class="byline-meta">
+                <span id="artDate"></span>
+                <span>•</span>
+                <span id="artReadTime"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="article-hero__media">
+            <img id="artHeroImage" src="assets/copper-market.jpg" alt="تصویر شاخص مقاله" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Article Body + Sticky TOC -->
+    <section class="section article-layout-section">
+      <div class="container article-layout">
+        <!-- Sticky Sidebar TOC & Actions -->
+        <aside class="article-sidebar">
+          <div class="sidebar-box">
+            <h4>فهرست مطالب</h4>
+            <ul class="toc-list" id="artToc"></ul>
+          </div>
+          <div class="sidebar-box sidebar-actions">
+            <h4>ابزارهای مطالعه</h4>
+            <button class="btn btn-outline-dark btn-sm btn-block" id="copyLinkBtn">کپی لینک مقاله</button>
+            <button class="btn btn-navy btn-sm btn-block" id="bookmarkBtn">ذخیره در نشان‌شده‌ها</button>
+          </div>
+        </aside>
+
+        <!-- Main Article Content -->
+        <article class="article-content">
+          <!-- Key Takeaways -->
+          <div class="takeaways-box" id="artTakeawaysBox">
+            <h3>نکات کلیدی گزارش</h3>
+            <ul id="artTakeaways"></ul>
+          </div>
+
+          <!-- Interactive Price Trend Chart (Shown when article has chartMeta) -->
+          <div class="chart-card" id="artChartCard" hidden>
+            <div class="chart-card__head">
+              <div>
+                <h3 id="chartTitle">روند قیمت مرجع</h3>
+                <div class="chart-kpi">
+                  <strong id="chartCurrent">—</strong>
+                  <span class="chart-change" id="chartChange">—</span>
+                </div>
+              </div>
+              <div class="chart-ranges" role="group" aria-label="بازه زمانی نمودار">
+                <button class="range-btn" data-range="1m">۱ ماه</button>
+                <button class="range-btn" data-range="3m">۳ ماه</button>
+                <button class="range-btn is-active" data-range="6m">۶ ماه</button>
+                <button class="range-btn" data-range="1y">۱ سال</button>
+              </div>
+            </div>
+            <div class="chart-canvas" id="chartSvgWrap"></div>
+          </div>
+
+          <!-- Dynamic Article Sections -->
+          <div id="artSections"></div>
+
+          <!-- Marketplace CTA inside Article -->
+          <div class="inline-cta">
+            <div>
+              <h4>آماده معامله شفاف در آرتابین هستید؟</h4>
+              <p>به اتاق معامله، پروفایل ۳۶۰ اختصاصی و خدمات تامین مالی و بازرسی دسترسی پیدا کنید.</p>
+            </div>
+            <a href="login.html" class="btn btn-copper btn-sm">ورود به بازارگاه</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="section related-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow eyebrow--dark">
+              <span class="eyebrow-line"></span>
+              <span>پیشنهاد تحریریه</span>
+            </div>
+            <h2 class="section-title">مقالات مرتبط</h2>
+          </div>
+          <a href="blog.html" class="btn btn-outline-dark btn-sm">بازگشت به آرشیو وبلاگ ←</a>
+        </div>
+        <div class="editorial-grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-logo-wrap"><img src="assets/artabin-logo-fa.png" alt="آرتابین — مذاکره مطمئن برای خرید" class="brand-logo-img" /></span>
+        </a>
+        <p class="footer-desc">
+          بستر تخصصی تجارت شفاف فلزات با محوریت داده، امنیت مالی، بازرسی استاندارد و مدیریت یکپارچه لجستیک و انبار.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>دسترسی سریع</h5>
+        <ul>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="index.html#stakeholders">فعالان بازارگاه</a></li>
+          <li><a href="services.html">خدمات ما</a></li>
+          <li><a href="products.html">محصولات</a></li>
+          <li><a href="blog.html">وبلاگ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>رسانه آرتابین</h5>
+        <ul>
+          <li><a href="weekly.html">آرتابین تاک</a></li>
+          <li><a href="magazine.html">مجله آرتابین</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>حقوقی و تماس</h5>
+        <ul>
+          <li><a href="faq.html">سوالات متداول</a></li>
+          <li><a href="privacy.html">حریم خصوصی</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© ۱۴۰۵ آرتابین</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      let toastTimer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3200);
+      }
+
+      // Render ticker
+      const track = document.getElementById('tickerTrack');
+      if (track) {
+        const html = MARKET_TICKERS.map(t => `
+          <span class="ticker-item">
+            <strong>${t.name}</strong>
+            <span class="ticker-price">${t.price}</span>
+            <span class="${t.up ? 'ticker-up' : 'ticker-down'}">${t.delta}</span>
+          </span>`).join('');
+        track.innerHTML = html + html;
+      }
+
+      // Mobile Drawer
+      const drawer = document.getElementById('mobileDrawer');
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const closeDrawer = () => {
+        drawer.classList.remove('is-open');
+        drawer.setAttribute('aria-hidden', 'true');
+        mobileBtn.setAttribute('aria-expanded', 'false');
+      };
+      mobileBtn?.addEventListener('click', () => {
+        drawer.classList.add('is-open');
+        drawer.setAttribute('aria-hidden', 'false');
+        mobileBtn.setAttribute('aria-expanded', 'true');
+      });
+      document.getElementById('mobileDrawerClose')?.addEventListener('click', closeDrawer);
+      drawer?.addEventListener('click', e => { if (e.target === drawer) closeDrawer(); });
+
+      // Reading progress bar
+      const progressBar = document.getElementById('readingProgress');
+      window.addEventListener('scroll', () => {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, (window.scrollY / docHeight) * 100) : 0;
+        progressBar.style.width = `${pct}%`;
+        document.getElementById('siteHeader').classList.toggle('is-scrolled', window.scrollY > 18);
+      });
+
+      // Resolve article by query param
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'price-vs-total-cost';
+      const article = ARTICLES.find(a => a.id === id) || ARTICLES[0];
+
+      document.title = `${article.title} | آرتابین`;
+      document.getElementById('artCategoryCrumb').textContent = article.categoryLabel;
+      document.getElementById('artCategoryBadge').textContent = article.categoryLabel;
+      document.getElementById('artTitle').textContent = article.title;
+      document.getElementById('artExcerpt').textContent = article.excerpt;
+      document.getElementById('artAuthor').textContent = article.author;
+      document.getElementById('artAuthorRole').textContent = article.authorRole || 'تحریریه آرتابین';
+      document.getElementById('artDate').textContent = article.date;
+      document.getElementById('artReadTime').textContent = `زمان مطالعه: ${article.readTime}`;
+      const heroImg = document.getElementById('artHeroImage');
+      heroImg.src = article.image || 'assets/copper-market.jpg';
+      heroImg.alt = article.title;
+
+      // Takeaways
+      const takeawaysEl = document.getElementById('artTakeaways');
+      takeawaysEl.innerHTML = (article.takeaways || []).map(item => `<li>${item}</li>`).join('');
+
+      // Sections & TOC
+      const sectionsEl = document.getElementById('artSections');
+      const tocEl = document.getElementById('artToc');
+      sectionsEl.innerHTML = (article.sections || []).map(sec => `
+        <section class="prose-section" id="${sec.id}">
+          <h2>${sec.heading}</h2>
+          ${sec.paragraphs.map(p => `<p>${p}</p>`).join('')}
+          ${sec.quote ? `<blockquote class="editorial-quote">${sec.quote}</blockquote>` : ''}
+        </section>
+      `).join('');
+
+      tocEl.innerHTML = (article.sections || []).map(sec =>
+        `<li><a href="#${sec.id}">${sec.heading}</a></li>`
+      ).join('');
+
+      // Interactive SVG Chart
+      if (article.chartMeta) {
+        const card = document.getElementById('artChartCard');
+        card.hidden = false;
+        document.getElementById('chartTitle').textContent = article.chartMeta.title;
+        document.getElementById('chartCurrent').textContent = `${article.chartMeta.current} ${article.chartMeta.unit}`;
+        document.getElementById('chartChange').textContent = article.chartMeta.change;
+
+        function renderChart(rangeKey) {
+          const data = article.chartMeta.ranges[rangeKey];
+          if (!data) return;
+          const w = 680, h = 210, padX = 42, padY = 28;
+          const minV = Math.min(...data.values) * 0.96;
+          const maxV = Math.max(...data.values) * 1.03;
+          const xStep = (w - padX * 2) / Math.max(1, data.values.length - 1);
+          const pts = data.values.map((v, i) => {
+            const x = padX + i * xStep;
+            const y = h - padY - ((v - minV) / (maxV - minV || 1)) * (h - padY * 2);
+            return { x, y, v, label: data.labels[i] };
+          });
+          const linePath = pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x},${p.y}`).join(' ');
+          const areaPath = `${linePath} L${pts[pts.length - 1].x},${h - padY} L${pts[0].x},${h - padY} Z`;
+
+          document.getElementById('chartSvgWrap').innerHTML = `
+            <svg viewBox="0 0 ${w} ${h}" class="trend-svg" role="img" aria-label="${article.chartMeta.title}">
+              <defs>
+                <linearGradient id="artAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#C87533" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="#C87533" stop-opacity="0.02"/>
+                </linearGradient>
+              </defs>
+              <line x1="${padX}" y1="${h - padY}" x2="${w - padX}" y2="${h - padY}" stroke="#E2DCD2" stroke-width="1"/>
+              <path d="${areaPath}" fill="url(#artAreaGrad)"/>
+              <path d="${linePath}" fill="none" stroke="#C87533" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              ${pts.map(p => `
+                <circle cx="${p.x}" cy="${p.y}" r="5" fill="#0B192C" stroke="#E8B080" stroke-width="2"/>
+                <text x="${p.x}" y="${h - 8}" text-anchor="middle" fill="#64748B" font-size="11">${p.label}</text>
+                <text x="${p.x}" y="${p.y - 12}" text-anchor="middle" fill="#0B192C" font-size="11" font-weight="700">${p.v.toLocaleString('en-US')}</text>
+              `).join('')}
+            </svg>
+          `;
+        }
+
+        renderChart('6m');
+        card.querySelectorAll('.range-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            card.querySelectorAll('.range-btn').forEach(b => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            renderChart(btn.dataset.range);
+          });
+        });
+      }
+
+      // Actions
+      document.getElementById('copyLinkBtn')?.addEventListener('click', () => {
+        navigator.clipboard?.writeText(window.location.href).catch(() => {});
+        showToast('لینک مقاله کپی شد.');
+      });
+      document.getElementById('bookmarkBtn')?.addEventListener('click', (e) => {
+        e.currentTarget.textContent = '✓ ذخیره شد';
+        showToast('مقاله به نشان‌شده‌های شما اضافه شد.');
+      });
+
+      // Related Articles
+      const related = ARTICLES.filter(a => a.id !== article.id).slice(0, 3);
+      document.getElementById('relatedGrid').innerHTML = related.map(art => `
+        <a href="article.html?id=${art.id}" class="article-card">
+          <div class="article-card__visual has-image ${art.visual}">
+            <img src="${art.image}" alt="${art.title}" loading="lazy" />
+            <div class="vis-overlay"></div>
+            <span class="vis-tag">${art.categoryLabel}</span>
+          </div>
+          <div class="article-card__content">
+            <div class="article-card__meta"><span>${art.date}</span><span>•</span><span>${art.readTime}</span></div>
+            <h3 class="article-card__title">${art.title}</h3>
+            <p class="article-card__excerpt">${art.excerpt}</p>
+            <div class="article-card__footer">
+              <span class="article-author">${art.author}</span>
+              <span class="article-cta">مطالعه ←</span>
+            </div>
+          </div>
+        </a>
+      `).join('');
+    })();
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>
